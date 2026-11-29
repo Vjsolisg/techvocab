@@ -1,7 +1,7 @@
 {
- "version": "2026.11.25.2",
- "updated": "2026-11-25",
- "notes": "Fusión: 18 términos de tus chats del 20-25/11 + 20 términos de la tarea semanal (gramática, documentación, VFU, aguas/energía) + 2 ejemplos corregidos (Reglamento UE 2026/1738).",
+ "version": "2026.11.29",
+ "updated": "2026-11-29",
+ "notes": "+18 términos: gramática (4), reuniones (4), comunicación/compras (4), documentación (2), VFU (2) y aguas (2). Total 343.",
  "CATS": {
   "general": {
    "label": "General English",
@@ -3766,9 +3766,203 @@
    "es": "Cloro residual — concentración de cloro que queda en el agua tratada tras el tiempo de contacto y la protege en la red de distribución",
    "ex": "Free chlorine residual at the end of the network dropped, so we increased the dose at the reservoir outlet.",
    "ph": "/ˈklɔːriːn rɪˈzɪdjuəl/"
+  },
+  {
+   "id": "gr09",
+   "term": "FEWER vs LESS",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Use 'fewer' with plural countable nouns and 'less' with uncountable nouns",
+   "es": "'Fewer' con sustantivos contables en plural; 'less' con incontables",
+   "ex": "This year we had fewer pump failures and less unplanned downtime.",
+   "rule": "✓ fewer + failures / samples / vehicles | ✓ less + water / energy / sludge | ✗ NOT 'less failures'",
+   "confusionWith": "MORE (válido para ambos: more failures, more energy)",
+   "ph": "/ˈfjuːə/ · /les/"
+  },
+  {
+   "id": "gr10",
+   "term": "MAKE vs DO",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "'Make' is used for creating or producing something and in fixed phrases (make a decision, make a mistake); 'do' is used for tasks, work and activities (do maintenance, do an audit)",
+   "es": "'Make' para crear o producir y en expresiones fijas (tomar una decisión, cometer un error); 'do' para tareas, trabajos y actividades (hacer mantenimiento, una auditoría)",
+   "ex": "We need to make a decision on the blower before we do the annual maintenance.",
+   "rule": "✓ make a decision / a mistake / progress / an offer | ✓ do maintenance / an audit / the paperwork / business | ✗ NOT 'do a decision'",
+   "confusionWith": "TAKE (take a decision también es correcto en inglés británico)",
+   "ph": "/meɪk/ · /duː/"
+  },
+  {
+   "id": "gr11",
+   "term": "Second conditional (If + past, would)",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Used for hypothetical or unlikely situations in the present or future: if + past simple, would + infinitive",
+   "es": "Condicional hipotético: situaciones improbables o imaginarias en presente o futuro. If + pasado simple, would + infinitivo",
+   "ex": "If we had a larger storm tank, we wouldn't need to bypass the plant during heavy rain.",
+   "rule": "✓ If we had…, we would… | ✓ If I were you, I would… | ✗ NOT 'If we would have…' en la cláusula con if",
+   "confusionWith": "FIRST CONDITIONAL (If + present, will: situaciones reales y probables)",
+   "ph": "/ˈsekənd kənˈdɪʃənl/"
+  },
+  {
+   "id": "gr12",
+   "term": "MUSTN'T vs DON'T HAVE TO",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "'Mustn't' means something is prohibited; 'don't have to' means it is not necessary, but allowed",
+   "es": "'Mustn't' = está prohibido; 'don't have to' = no es necesario, pero se puede",
+   "ex": "You mustn't enter the digester without a gas detector, but you don't have to wear a helmet in the control room.",
+   "rule": "✓ mustn't = prohibición | ✓ don't have to = sin obligación | ✓ must / have to = obligación (casi equivalentes en afirmativa)",
+   "confusionWith": "SHOULD (recomendación, no obligación)",
+   "ph": "/ˈmʌsnt/ · /dəʊnt hæv tuː/"
+  },
+  {
+   "id": "m11",
+   "term": "Sticking point",
+   "type": "Noun Phrase",
+   "cat": "meetings",
+   "en": "an issue on which the parties cannot agree and which blocks progress in a negotiation or meeting",
+   "es": "Escollo / punto conflictivo — asunto en el que las partes no se ponen de acuerdo y que bloquea la negociación",
+   "ex": "The main sticking point in the contract was who pays for sludge transport.",
+   "ph": "/ˈstɪkɪŋ pɔɪnt/"
+  },
+  {
+   "id": "m12",
+   "term": "Take it offline",
+   "type": "Expresión",
+   "cat": "meetings",
+   "en": "to discuss a specific issue later, outside the meeting, with only the people involved",
+   "es": "Tratarlo aparte — dejar un tema para comentarlo después, fuera de la reunión, solo con los implicados",
+   "ex": "This billing issue only affects two of us, so let's take it offline after the meeting.",
+   "ph": "/teɪk ɪt ˌɒfˈlaɪn/"
+  },
+  {
+   "id": "m13",
+   "term": "Table (a proposal)",
+   "type": "Verbo",
+   "cat": "meetings",
+   "en": "in British English, to present something formally for discussion; in American English it means the opposite: to postpone discussing it",
+   "es": "Presentar una propuesta para debate (inglés británico); en inglés americano significa lo contrario: aplazarla",
+   "ex": "The plant manager tabled a proposal to replace the old centrifuge at Monday's meeting.",
+   "note": "Falso amigo entre UK y US: con interlocutores americanos, mejor 'put forward a proposal' (presentar) o 'postpone' (aplazar).",
+   "ph": "/ˈteɪbl/"
+  },
+  {
+   "id": "m14",
+   "term": "Wrap up",
+   "type": "Phrasal Verb",
+   "cat": "meetings",
+   "en": "to finish or conclude a meeting, discussion or task",
+   "es": "Terminar, cerrar o concluir una reunión, debate o tarea",
+   "ex": "Let's wrap up with the action items and the date of the next meeting.",
+   "ph": "/ræp ʌp/"
+  },
+  {
+   "id": "c11",
+   "term": "Lead time",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "time between placing an order and receiving the goods or service",
+   "es": "Plazo de entrega — tiempo entre hacer el pedido y recibir el material o servicio",
+   "ex": "The lead time for the new membrane modules is twelve weeks, so we must order them now.",
+   "ph": "/ˈliːd taɪm/"
+  },
+  {
+   "id": "c12",
+   "term": "Quotation (quote)",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "formal document from a supplier stating the price and conditions for goods or services",
+   "es": "Presupuesto / oferta económica — documento del proveedor con precio y condiciones",
+   "ex": "Could you send us a quotation for two dosing pumps, including installation and commissioning?",
+   "ph": "/kwəʊˈteɪʃn/ · /kwəʊt/"
+  },
+  {
+   "id": "c13",
+   "term": "Purchase order (PO)",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "official document issued by a buyer to a supplier confirming an order, with quantities, prices and delivery terms",
+   "es": "Orden de compra / pedido — documento oficial del comprador que confirma el encargo, con cantidades, precios y condiciones",
+   "ex": "Please quote the PO number on every invoice, or accounts will not process the payment.",
+   "ph": "/ˈpɜːtʃəs ˌɔːdə/ · /ˌpiː ˈəʊ/"
+  },
+  {
+   "id": "c14",
+   "term": "Warranty claim",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "request to a supplier to repair or replace a faulty product free of charge under its warranty",
+   "es": "Reclamación en garantía — solicitud al proveedor para reparar o sustituir gratis un producto defectuoso",
+   "ex": "We filed a warranty claim because the mixer's gearbox failed after only four months.",
+   "ph": "/ˈwɒrənti kleɪm/"
+  },
+  {
+   "id": "d13",
+   "term": "Bill of Quantities (BOQ)",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "document listing the items of work and materials of a project with their measured quantities, used for pricing tenders",
+   "es": "Mediciones y presupuesto — relación de partidas de obra y materiales con sus cantidades, base para valorar ofertas",
+   "ex": "Each bidder must price every item in the Bill of Quantities.",
+   "ph": "/ˌbɪl əv ˈkwɒntətiz/"
+  },
+  {
+   "id": "d14",
+   "term": "Non-conformity report (NCR)",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "document that records a deviation from a requirement, its cause and the corrective action taken",
+   "es": "Informe de no conformidad — registra un incumplimiento de un requisito, su causa y la acción correctiva",
+   "ex": "The auditor raised a non-conformity report because the waste log had missing entries.",
+   "ph": "/ˌnɒn kənˈfɔːməti rɪˈpɔːt/"
+  },
+  {
+   "id": "s19",
+   "term": "Brake fluid",
+   "type": "Fluido Peligroso",
+   "cat": "scrapping",
+   "en": "hydraulic fluid of the braking system; it is drained and stored separately during ELV depollution",
+   "es": "Líquido de frenos — fluido hidráulico del sistema de frenos; se extrae y almacena por separado en la descontaminación del VFU",
+   "ex": "The operator drained the brake fluid into a labelled container before removing the wheels.",
+   "ph": "/ˈbreɪk ˌfluːɪd/"
+  },
+  {
+   "id": "s20",
+   "term": "Weighbridge",
+   "type": "Equipo",
+   "cat": "scrapping",
+   "en": "large scale set into the ground for weighing vehicles and their loads",
+   "es": "Báscula puente — báscula de gran tamaño a ras de suelo para pesar vehículos y cargas",
+   "ex": "Every truck of baled hulks is weighed on the weighbridge before it leaves the yard.",
+   "ph": "/ˈweɪbrɪdʒ/"
+  },
+  {
+   "id": "w27",
+   "term": "Backwash",
+   "type": "Proceso",
+   "cat": "water",
+   "en": "cleaning a filter by reversing the flow of water (often with air) to remove the trapped solids",
+   "es": "Contralavado — limpieza de un filtro invirtiendo el sentido del flujo (a menudo con aire) para eliminar los sólidos retenidos",
+   "ex": "Head loss reached the set point, so the sand filter started its backwash cycle.",
+   "ph": "/ˈbækwɒʃ/"
+  },
+  {
+   "id": "w28",
+   "term": "Jar test",
+   "type": "Ensayo",
+   "cat": "water",
+   "en": "laboratory test that simulates coagulation and flocculation in beakers to find the optimum chemical dose",
+   "es": "Ensayo de jarras — prueba de laboratorio que simula la coagulación-floculación en vasos para hallar la dosis óptima de reactivo",
+   "ex": "After the storm we ran a jar test and reduced the coagulant dose by 15%.",
+   "ph": "/ˈdʒɑː test/"
   }
  ],
  "changelog": [
+  {
+   "version": "2026.11.29",
+   "date": "2026-11-29",
+   "notes": "+18 términos: gramática (fewer/less, make/do, second conditional, mustn't/don't have to), reuniones (sticking point, take it offline, table a proposal, wrap up), comunicación (lead time, quotation, purchase order, warranty claim), documentación (BOQ, NCR), VFU (brake fluid, weighbridge) y aguas (backwash, jar test). Total 343."
+  },
   {
    "version": "2026.11.25.2",
    "date": "2026-11-25",
