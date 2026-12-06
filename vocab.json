@@ -1,7 +1,7 @@
 {
- "version": "2026.12.06",
+ "version": "2026.12.06.2",
  "updated": "2026-12-06",
- "notes": "Nuevo módulo «9 VERBOS»: 204 phrasal verbs y expresiones de take, get, make, look, go, come, turn, put y give (carrusel de EspeakEnglish en TikTok, revisado: 23 con traducción ajustada, 12 descartados). Entrenamiento aparte con flashcards, quiz de significado y ejercicio de completar la partícula. Vocabulario general sin cambios: 343.",
+ "notes": "+17 términos: gramática (used to, third conditional, say/tell, artículo cero), reuniones (show of hands, park it, on the same page), comunicación (invoice, delivery note, payment terms), documentación (risk assessment, SOP, logbook), VFU (waste oil, baler) y aguas (screening, grit chamber). Total 360 + 204 (9 verbos).",
  "CATS": {
   "general": {
    "label": "General English",
@@ -3955,6 +3955,185 @@
    "es": "Ensayo de jarras — prueba de laboratorio que simula la coagulación-floculación en vasos para hallar la dosis óptima de reactivo",
    "ex": "After the storm we ran a jar test and reduced the coagulant dose by 15%.",
    "ph": "/ˈdʒɑː test/"
+  },
+  {
+   "id": "gr13",
+   "term": "USED TO vs BE USED TO",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "'Used to + infinitive' describes a past habit that no longer happens; 'be/get used to + -ing' means being or becoming accustomed to something",
+   "es": "'Used to + infinitivo' = hábito pasado que ya no ocurre; 'be/get used to + -ing' = estar/acostumbrarse a algo",
+   "ex": "We used to dose alum by hand; now the operators are used to working with the automatic system.",
+   "rule": "✓ used to check (antes revisábamos) | ✓ be used to checking (estar acostumbrado) | ✗ NOT 'I am used to check'",
+   "confusionWith": "USUALLY (presente habitual: we usually check)",
+   "ph": "/ˈjuːst tə/ · /bi ˈjuːst tə/"
+  },
+  {
+   "id": "gr14",
+   "term": "Third conditional (If + past perfect, would have)",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Used for imaginary situations in the past and their results, often for regrets or lessons learned",
+   "es": "Condicional del pasado: situaciones que no ocurrieron y su resultado imaginario; útil para lecciones aprendidas",
+   "ex": "If we had cleaned the screens on Friday, the pumps wouldn't have tripped during the storm.",
+   "rule": "✓ If + had + participio, would have + participio | ✗ NOT 'If we would have cleaned…'",
+   "confusionWith": "SECOND CONDITIONAL (If + past, would: presente o futuro hipotético)",
+   "ph": "/θɜːd kənˈdɪʃənl/"
+  },
+  {
+   "id": "gr15",
+   "term": "SAY vs TELL",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "'Tell' needs a person as object (tell someone something); 'say' does not take a person directly (say something, or say something to someone)",
+   "es": "'Tell' lleva persona como objeto (tell someone); 'say' no (say something / say something to someone)",
+   "ex": "The inspector told us that the records were incomplete, and he said we had two weeks to fix them.",
+   "rule": "✓ tell me / tell the team | ✓ say that… / say to me | ✗ NOT 'he said me' · ✗ NOT 'he told that…'",
+   "confusionWith": "SPEAK / TALK (hablar, sin el contenido exacto)",
+   "ph": "/seɪ/ · /tel/"
+  },
+  {
+   "id": "gr16",
+   "term": "Zero article (general statements)",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "No article is used with plural or uncountable nouns when speaking in general; 'the' is used only for something specific",
+   "es": "Sin artículo con plurales o incontables en sentido general; 'the' solo para algo concreto. Error frecuente en hispanohablantes",
+   "ex": "Sludge is a by-product of wastewater treatment; the sludge from our plant goes to farmland.",
+   "rule": "✓ Water is essential | ✓ The water in tank 2 is turbid | ✗ NOT 'The water is essential for life'",
+   "confusionWith": "THE (específico: el que ya conocemos)",
+   "ph": "/ˈzɪərəʊ ˈɑːtɪkl/"
+  },
+  {
+   "id": "m15",
+   "term": "Show of hands",
+   "type": "Noun Phrase",
+   "cat": "meetings",
+   "en": "a quick vote in which people raise their hands to show agreement",
+   "es": "Votación a mano alzada",
+   "ex": "Let's have a show of hands: who agrees to move the shutdown to January?",
+   "ph": "/ˌʃəʊ əv ˈhændz/"
+  },
+  {
+   "id": "m16",
+   "term": "Park it (park an issue)",
+   "type": "Expresión",
+   "cat": "meetings",
+   "en": "to leave a topic aside for now and come back to it later",
+   "es": "Aparcar un tema — dejarlo de lado de momento y retomarlo más tarde",
+   "ex": "We're running out of time, so let's park the budget question until next week.",
+   "note": "Distinto de 'take it offline' (tratarlo aparte con los implicados): 'park it' solo lo aplaza.",
+   "ph": "/pɑːk ɪt/"
+  },
+  {
+   "id": "m17",
+   "term": "On the same page",
+   "type": "Expresión Idiom.",
+   "cat": "meetings",
+   "en": "in agreement or sharing the same understanding of a situation",
+   "es": "Estar de acuerdo / en sintonía; tener la misma información",
+   "ex": "Before we call the contractor, let's make sure we're all on the same page about the deadline.",
+   "ph": "/ɒn ðə ˌseɪm ˈpeɪdʒ/"
+  },
+  {
+   "id": "c15",
+   "term": "Invoice",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "document sent by a supplier asking for payment for goods or services delivered",
+   "es": "Factura — documento del proveedor que solicita el pago de lo suministrado",
+   "ex": "The invoice doesn't match the purchase order, so we can't approve it yet.",
+   "ph": "/ˈɪnvɔɪs/"
+  },
+  {
+   "id": "c16",
+   "term": "Delivery note",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "document that comes with a delivery and lists the goods supplied, signed by the receiver",
+   "es": "Albarán — documento que acompaña a la entrega con lo suministrado; lo firma quien recibe",
+   "ex": "Check the drums against the delivery note before you sign it.",
+   "ph": "/dɪˈlɪvəri nəʊt/"
+  },
+  {
+   "id": "c17",
+   "term": "Payment terms",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "conditions agreed for paying an invoice, such as the period allowed (e.g. 30 days net)",
+   "es": "Condiciones de pago — plazo y forma acordados para pagar una factura (p. ej. 30 días)",
+   "ex": "Our standard payment terms are 30 days from the invoice date.",
+   "ph": "/ˈpeɪmənt tɜːmz/"
+  },
+  {
+   "id": "d15",
+   "term": "Risk assessment",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "document that identifies the hazards of a task, evaluates the risks and sets the control measures",
+   "es": "Evaluación de riesgos — identifica los peligros de una tarea, valora los riesgos y fija las medidas de control",
+   "ex": "No one enters the wet well until the risk assessment for confined spaces has been signed.",
+   "ph": "/ˈrɪsk əˌsesmənt/"
+  },
+  {
+   "id": "d16",
+   "term": "Standard Operating Procedure (SOP)",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "written step-by-step instructions for carrying out a routine task in the same way every time",
+   "es": "Procedimiento normalizado de trabajo — instrucciones escritas paso a paso para hacer una tarea rutinaria siempre igual",
+   "ex": "New operators must follow the SOP for draining fuel tanks until they are signed off.",
+   "ph": "/ˌstændəd ˈɒpəreɪtɪŋ prəˈsiːdʒə/"
+  },
+  {
+   "id": "d17",
+   "term": "Logbook",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "book or record where operators write down readings, events and actions during each shift",
+   "es": "Libro de registro / cuaderno de operación — donde se anotan lecturas, incidencias y actuaciones de cada turno",
+   "ex": "Record the dissolved oxygen readings and the blower changes in the logbook.",
+   "ph": "/ˈlɒɡbʊk/"
+  },
+  {
+   "id": "s21",
+   "term": "Waste oil (used oil)",
+   "type": "Residuo Peligroso",
+   "cat": "scrapping",
+   "en": "engine or gearbox oil drained from vehicles; it is collected separately as hazardous waste",
+   "es": "Aceite usado — aceite de motor o de caja de cambios extraído de los vehículos; se recoge aparte como residuo peligroso",
+   "ex": "The waste oil tank is almost full, so book a collection with the authorised waste manager.",
+   "ph": "/ˌweɪst ˈɔɪl/"
+  },
+  {
+   "id": "s22",
+   "term": "Baler (car baler)",
+   "type": "Equipo",
+   "cat": "scrapping",
+   "en": "machine that compresses depolluted car bodies into compact blocks for transport",
+   "es": "Prensa empacadora — compacta las carrocerías descontaminadas en bloques para su transporte",
+   "ex": "We ran the baler all morning to load the truck for the shredding plant.",
+   "ph": "/ˈbeɪlə/"
+  },
+  {
+   "id": "w29",
+   "term": "Screening",
+   "type": "Proceso",
+   "cat": "water",
+   "en": "first stage of wastewater treatment, which removes large solids with bar screens or fine screens",
+   "es": "Desbaste — primera etapa del tratamiento de aguas residuales; retiene los sólidos gruesos con rejas o tamices",
+   "ex": "Wet wipes keep blocking the screening at the inlet works.",
+   "ph": "/ˈskriːnɪŋ/"
+  },
+  {
+   "id": "w30",
+   "term": "Grit chamber",
+   "type": "Equipo",
+   "cat": "water",
+   "en": "tank that slows the flow so that sand and grit settle out before biological treatment",
+   "es": "Desarenador — depósito que reduce la velocidad del agua para que sedimenten arenas y gravas antes del tratamiento biológico",
+   "ex": "Sand from the grit chamber is washed and sent to landfill.",
+   "ph": "/ˈɡrɪt ˌtʃeɪmbə/"
   }
  ],
  "PV9_META": {
@@ -7139,6 +7318,11 @@
   }
  ],
  "changelog": [
+  {
+   "version": "2026.12.06.2",
+   "date": "2026-12-06",
+   "notes": "+17 términos: gramática (used to, third conditional, say/tell, artículo cero), reuniones (show of hands, park it, on the same page), comunicación (invoice, delivery note, payment terms), documentación (risk assessment, SOP, logbook), VFU (waste oil, baler) y aguas (screening, grit chamber). Total 360 + 204 (9 verbos)."
+  },
   {
    "version": "2026.12.06",
    "date": "2026-12-06",
