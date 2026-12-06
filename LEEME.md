@@ -25,9 +25,11 @@ El proyecto English Teacher es la **fuente principal**: escribe el vocabulario e
 https://claude.ai/artifact/WKftAcbadRJXpCU734Zjn3 (archivo `vocab.json` + datos embebidos en la página).
 
 Cada vez que el artefacto se republica, la sesión de Claude que mantiene este repo:
-1. Lee el `vocab.json` del artefacto.
+1. Lee el `vocab.json` **y el `index.html`** del artefacto. El proyecto también puede cambiar el código
+   de la página (p. ej. el módulo «9 VERBOS» del 06/12/2026): `python3 -I tools/sync_page.py <index.html>`
+   lo adopta en `src/app.html`; revisa `git diff src/app.html` (hosts externos nuevos, actualizador intacto).
 2. `python3 -I tools/sync.py <vocab_del_artefacto.json>` → fusiona (el artefacto manda; no se borra ningún id; si hace falta, sube la versión).
 3. `node tools/validate.js && node tools/build.js`, commit y push a `main` → la Action publica en GitHub Pages.
-4. Si `republish_artifact` es `true`, republica el artefacto con el `vocab.json` fusionado para que el proyecto vea lo mismo.
+4. Si `republish_artifact` es `true` (o se añadieron términos), republica el artefacto **con la página de `dist/artifact.html` ya sincronizada**, nunca con una página anterior a la del artefacto, con el `vocab.json` fusionado para que el proyecto vea lo mismo.
 
 Además hay una comprobación diaria de respaldo por si algún aviso no llegara.
