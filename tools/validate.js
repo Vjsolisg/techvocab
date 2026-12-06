@@ -13,6 +13,10 @@ d.V.forEach((v,i)=>{
   if(v.connCat&&!d.CONN_CATS[v.connCat])err.push(`${w}: tipo de conector desconocido ${v.connCat}`);
   if(v.cat==='connectors'&&v.register&&!d.REGISTERS[v.register])err.push(`${w}: registro desconocido ${v.register}`);
 });
+if(d.PV9){const pvIds=new Set();d.PV9.forEach((v,i)=>{const w=`PV9 #${i} (${v.id||'sin id'})`;
+  for(const k of ['id','term','base','es','ex'])if(!v[k])err.push(`${w}: falta ${k}`);
+  if(pvIds.has(v.id)||ids.has(v.id))err.push(`${w}: id duplicado`);pvIds.add(v.id);
+  if(d.PV9_META&&!d.PV9_META.verbs[v.base])err.push(`${w}: verbo base desconocido ${v.base}`);});}
 if(!d.changelog||d.changelog[0].version!==d.version)err.push('changelog[0] debe corresponder a la versión actual');
 if(err.length){console.error(err.join('\n'));process.exit(1);}
 console.log(`OK v${d.version}: ${d.V.length} términos`);

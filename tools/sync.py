@@ -56,7 +56,9 @@ def main():
             seen.add(e["version"]); cl.append(e)
     merged["changelog"] = sorted(cl, key=lambda e: ver(e["version"]), reverse=True)
 
-    content_same_as_repo = {x["id"]: x for x in merged["V"]} == R
+    META = ("version", "updated", "notes", "changelog")
+    strip = lambda d: {k: v for k, v in d.items() if k not in META and k != "V"}
+    content_same_as_repo = {x["id"]: x for x in merged["V"]} == R and strip(merged) == strip(repo)
     if content_same_as_repo:
         print(json.dumps({"changed": False, "version": repo["version"], "republish_artifact": bool(repo_only),
                           "added": [], "edited": []}, ensure_ascii=False))
