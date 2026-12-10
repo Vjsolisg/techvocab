@@ -2,7 +2,24 @@
  "descripcion": "Reto semanal de 5 phrasal verbs enviado por email (lunes). No repetir ids ya enviados. Fuente: vocab.json (PV9 y V cat=phrasal).",
  "destinatario": "vjstull@gmail.com",
  "semanas": [
-  {"semana": "2026-12-10", "enviado": "2026-12-10", "ids": ["t9_look02", "t9_take19", "t9_get18", "t9_come01", "t9_make07"],
-   "terms": ["look into", "take (someone) through", "get across", "come across", "make up for"]}
+  {
+   "semana": "2026-12-10",
+   "enviado": "2026-12-10",
+   "ids": [
+    "t9_look02",
+    "t9_take19",
+    "t9_get18",
+    "t9_come01",
+    "t9_make07"
+   ],
+   "terms": [
+    "look into",
+    "take (someone) through",
+    "get across",
+    "come across",
+    "make up for"
+   ],
+   "threadId": "1a25f9958afe9794"
+  }
  ]
 }
