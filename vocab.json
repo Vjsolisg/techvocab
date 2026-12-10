@@ -1,7 +1,7 @@
 {
- "version": "2026.12.06.2",
- "updated": "2026-12-06",
- "notes": "+17 términos: gramática (used to, third conditional, say/tell, artículo cero), reuniones (show of hands, park it, on the same page), comunicación (invoice, delivery note, payment terms), documentación (risk assessment, SOP, logbook), VFU (waste oil, baler) y aguas (screening, grit chamber). Total 360 + 204 (9 verbos).",
+ "version": "2026.12.10",
+ "updated": "2026-12-10",
+ "notes": "Nuevo módulo «PRONUNCIACIÓN» (clase del 09/12/2026, double consonant rule): 60 palabras con IPA británica y americana, 15 parejas mínimas con audio y 20 excepciones. Tres ejercicios: ¿corta o larga?, escucha y elige, excepciones. Vocabulario general sin cambios: 360 + 204 (9 verbos).",
  "CATS": {
   "general": {
    "label": "General English",
@@ -7319,6 +7319,11 @@
  ],
  "changelog": [
   {
+   "version": "2026.12.10",
+   "date": "2026-12-10",
+   "notes": "Nuevo módulo «PRONUNCIACIÓN» (clase del 09/12/2026, double consonant rule): 60 palabras con IPA británica y americana, 15 parejas mínimas con audio y 20 excepciones. Tres ejercicios: ¿corta o larga?, escucha y elige, excepciones. Vocabulario general sin cambios: 360 + 204 (9 verbos)."
+  },
+  {
    "version": "2026.12.06.2",
    "date": "2026-12-06",
    "notes": "+17 términos: gramática (used to, third conditional, say/tell, artículo cero), reuniones (show of hands, park it, on the same page), comunicación (invoice, delivery note, payment terms), documentación (risk assessment, SOP, logbook), VFU (waste oil, baler) y aguas (screening, grit chamber). Total 360 + 204 (9 verbos)."
@@ -7352,6 +7357,1405 @@
    "version": "2026.11.05",
    "date": "2026-11-05",
    "notes": "Primera versión de la app: 263 términos importados de TechVocab Pro, con fonética IPA en todos."
+  }
+ ],
+ "PRON_META": {
+  "title": "Pronunciación",
+  "vowels": {
+   "a": {
+    "short": {
+     "uk": "/æ/",
+     "us": "/æ/",
+     "ex": "cap"
+    },
+    "long": {
+     "uk": "/eɪ/",
+     "us": "/eɪ/",
+     "ex": "cape"
+    }
+   },
+   "e": {
+    "short": {
+     "uk": "/e/",
+     "us": "/e/",
+     "ex": "bet"
+    },
+    "long": {
+     "uk": "/iː/",
+     "us": "/iː/",
+     "ex": "Pete"
+    }
+   },
+   "i": {
+    "short": {
+     "uk": "/ɪ/",
+     "us": "/ɪ/",
+     "ex": "kit"
+    },
+    "long": {
+     "uk": "/aɪ/",
+     "us": "/aɪ/",
+     "ex": "kite"
+    }
+   },
+   "o": {
+    "short": {
+     "uk": "/ɒ/",
+     "us": "/ɑː/",
+     "ex": "hop"
+    },
+    "long": {
+     "uk": "/əʊ/",
+     "us": "/oʊ/",
+     "ex": "hope"
+    }
+   },
+   "u": {
+    "short": {
+     "uk": "/ʌ/",
+     "us": "/ʌ/",
+     "ex": "cut"
+    },
+    "long": {
+     "uk": "/juː/",
+     "us": "/juː/",
+     "ex": "cute",
+     "alt": "/uː/ — rule"
+    }
+   }
+  },
+  "patterns": {
+   "WARM": {
+    "label": "Calentamiento",
+    "color": "#94A3B8",
+    "desc": "Palabras cuya grafía engaña"
+   },
+   "CVC": {
+    "label": "CVC",
+    "color": "#38BDF8",
+    "desc": "Consonante + vocal + consonante → vocal corta"
+   },
+   "CVCe": {
+    "label": "CVCe",
+    "color": "#F59E0B",
+    "desc": "La e final es muda y alarga la vocal"
+   },
+   "DBL": {
+    "label": "Consonante doble",
+    "color": "#10B981",
+    "desc": "Vocal + consonante doble → vocal corta"
+   },
+   "SGL": {
+    "label": "Consonante simple + vocal",
+    "color": "#F472B6",
+    "desc": "Vocal + una consonante + vocal → normalmente larga"
+   },
+   "EXC": {
+    "label": "Excepción",
+    "color": "#EF4444",
+    "desc": "La regla no lo explica: hay que memorizarla"
+   }
+  },
+  "lessons": [
+   {
+    "id": "pr1",
+    "date": "2026-12-09",
+    "title": "Double consonant rule",
+    "subtitle": "Regla de la consonante doble · vocales cortas y largas",
+    "source": "Clase de inglés — 9 de diciembre de 2026",
+    "sections": [
+     {
+      "h": "La regla en una frase",
+      "p": [
+       "Si a una vocal le sigue una consonante doble, la vocal suele ser corta: dinner, summer, happy, letter.",
+       "Funciona mejor al leer palabras con sufijo (-ing, -er, -ed) que con palabras sueltas. Con palabras sueltas, úsala como primera hipótesis y comprueba en un diccionario con audio (Cambridge u Oxford Learner's Dictionaries)."
+      ]
+     },
+     {
+      "h": "CVC y CVCe",
+      "p": [
+       "CVC (consonante + vocal + consonante) → vocal corta: bit, pin, hop, cut, kit, cap.",
+       "CVCe (la e final es muda) → vocal larga: bite, pine, hope, cute, kite, cape.",
+       "En bit, la i es corta /ɪ/. En bite, la e final no suena, pero alarga la i: /aɪ/."
+      ]
+     },
+     {
+      "h": "Resumen de patrones",
+      "table": {
+       "cols": [
+        "Patrón",
+        "Vocal",
+        "Ejemplos"
+       ],
+       "rows": [
+        [
+         "CVC",
+         "corta",
+         "bit, pin, hop, cut"
+        ],
+        [
+         "CVCe",
+         "larga",
+         "bite, pine, hope, cute"
+        ],
+        [
+         "vocal + consonante doble",
+         "corta",
+         "dinner, hopping, tapping"
+        ],
+        [
+         "vocal + una consonante + vocal",
+         "normalmente larga",
+         "diner, hoping, taping"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Por qué se dobla la consonante",
+      "p": [
+       "La consonante doble es una regla ortográfica que mantiene el sonido corto.",
+       "hop + ing → hopping: se dobla la p para que la o siga corta.",
+       "hope + ing → hoping: se quita la e, queda una sola consonante y la o es larga.",
+       "Al leer una palabra con -ing, -er o -ed, la consonante (simple o doble) te dice qué vocal tiene la raíz."
+      ]
+     },
+     {
+      "h": "Excepciones",
+      "table": {
+       "cols": [
+        "Caso",
+        "Ejemplos",
+        "Qué pasa"
+       ],
+       "rows": [
+        [
+         "a + ll",
+         "ball, call, tall",
+         "/ɔː/, no /æ/"
+        ],
+        [
+         "o + ll",
+         "roll, toll, poll",
+         "o larga /əʊ/ (US /oʊ/)"
+        ],
+        [
+         "a + ss",
+         "class, grass, pass",
+         "/ɑː/ en UK, /æ/ en US"
+        ],
+        [
+         "u + ll / sh",
+         "pull, full, push",
+         "/ʊ/, no /ʌ/"
+        ],
+        [
+         "-ild, -ind, -old, -ost",
+         "child, kind, cold, most",
+         "vocal larga con dos consonantes distintas"
+        ],
+        [
+         "e muda que no alarga",
+         "have, give, love, come",
+         "vocal corta a pesar de la e final"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Correcciones a mis apuntes",
+      "p": [
+       "En hoping y robe escribí «strong o»: lo correcto es long o.",
+       "La long u tiene dos sonidos: /uː/ en rule, ruling y /juː/ en cute, cuter.",
+       "fin /fɪn/ empieza con /f/ y termina en /n/: no se pronuncia como thing /θɪŋ/."
+      ]
+     }
+    ]
+   }
+  ],
+  "note": "Módulo extensible: añade lecciones en lessons (id, date, title, sections con p o table) y palabras en PRON con lesson=id. Campos de cada palabra: id único pr_*, word, es, uk, us (IPA), pat (clave de patterns), vowel y len (short|long|exc) para el quiz, pair (id de su pareja mínima), snd/pred {uk,us} para sonidos especiales y excepciones."
+ },
+ "PRON": [
+  {
+   "id": "pr_valve",
+   "word": "valve",
+   "term": "valve",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Válvula",
+   "uk": "/vælv/",
+   "us": "/vælv/",
+   "ph": "/vælv/",
+   "pat": "WARM",
+   "note": "La l se pronuncia, al contrario que en half, calf o talk.",
+   "type": "Pronunciación · Calentamiento",
+   "en": "Palabras cuya grafía engaña"
+  },
+  {
+   "id": "pr_bear",
+   "word": "bear",
+   "term": "bear",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Oso; soportar",
+   "uk": "/beə/",
+   "us": "/ber/",
+   "ph": "/beə/",
+   "pat": "WARM",
+   "pair": "pr_beer",
+   "note": "Rima con hair, care, where.",
+   "type": "Pronunciación · Calentamiento",
+   "en": "Palabras cuya grafía engaña"
+  },
+  {
+   "id": "pr_beer",
+   "word": "beer",
+   "term": "beer",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Cerveza",
+   "uk": "/bɪə/",
+   "us": "/bɪr/",
+   "ph": "/bɪə/",
+   "pat": "WARM",
+   "pair": "pr_bear",
+   "note": "Rima con here, near.",
+   "type": "Pronunciación · Calentamiento",
+   "en": "Palabras cuya grafía engaña"
+  },
+  {
+   "id": "pr_beard",
+   "word": "beard",
+   "term": "beard",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Barba",
+   "uk": "/bɪəd/",
+   "us": "/bɪrd/",
+   "ph": "/bɪəd/",
+   "pat": "WARM",
+   "note": "Trampa: se escribe como bear + d, pero suena como beer + d.",
+   "type": "Pronunciación · Calentamiento",
+   "en": "Palabras cuya grafía engaña"
+  },
+  {
+   "id": "pr_pronunciation",
+   "word": "pronunciation",
+   "term": "pronunciation",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Pronunciación",
+   "uk": "/prəˌnʌnsiˈeɪʃn/",
+   "us": "/prəˌnʌnsiˈeɪʃn/",
+   "ph": "/prəˌnʌnsiˈeɪʃn/",
+   "pat": "WARM",
+   "note": "El sustantivo pierde la «o» del verbo pronounce /prəˈnaʊns/: pronunciation, no «pronounciation».",
+   "type": "Pronunciación · Calentamiento",
+   "en": "Palabras cuya grafía engaña"
+  },
+  {
+   "id": "pr_dinner",
+   "word": "dinner",
+   "term": "dinner",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Cena",
+   "uk": "/ˈdɪnə/",
+   "us": "/ˈdɪnər/",
+   "ph": "/ˈdɪnə/",
+   "pat": "DBL",
+   "vowel": "i",
+   "len": "short",
+   "pair": "pr_diner",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_diner",
+   "word": "diner",
+   "term": "diner",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Comensal; (EE. UU.) restaurante económico",
+   "uk": "/ˈdaɪnə/",
+   "us": "/ˈdaɪnər/",
+   "ph": "/ˈdaɪnə/",
+   "pat": "SGL",
+   "vowel": "i",
+   "len": "long",
+   "pair": "pr_dinner",
+   "type": "Pronunciación · Consonante simple + vocal",
+   "en": "Vocal + una consonante + vocal → normalmente larga"
+  },
+  {
+   "id": "pr_summer",
+   "word": "summer",
+   "term": "summer",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Verano",
+   "uk": "/ˈsʌmə/",
+   "us": "/ˈsʌmər/",
+   "ph": "/ˈsʌmə/",
+   "pat": "DBL",
+   "vowel": "u",
+   "len": "short",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_happy",
+   "word": "happy",
+   "term": "happy",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Feliz",
+   "uk": "/ˈhæpi/",
+   "us": "/ˈhæpi/",
+   "ph": "/ˈhæpi/",
+   "pat": "DBL",
+   "vowel": "a",
+   "len": "short",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_letter",
+   "word": "letter",
+   "term": "letter",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Carta; letra",
+   "uk": "/ˈletə/",
+   "us": "/ˈletər/",
+   "ph": "/ˈletə/",
+   "pat": "DBL",
+   "vowel": "e",
+   "len": "short",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_hopping",
+   "word": "hopping",
+   "term": "hopping",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Saltando (a la pata coja)",
+   "uk": "/ˈhɒpɪŋ/",
+   "us": "/ˈhɑːpɪŋ/",
+   "ph": "/ˈhɒpɪŋ/",
+   "pat": "DBL",
+   "vowel": "o",
+   "len": "short",
+   "pair": "pr_hoping",
+   "note": "hop + ing → se dobla la p para que la o siga corta.",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_hoping",
+   "word": "hoping",
+   "term": "hoping",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Esperando, deseando",
+   "uk": "/ˈhəʊpɪŋ/",
+   "us": "/ˈhoʊpɪŋ/",
+   "ph": "/ˈhəʊpɪŋ/",
+   "pat": "SGL",
+   "vowel": "o",
+   "len": "long",
+   "pair": "pr_hopping",
+   "note": "hope + ing → se quita la e; una sola p y la o es larga. En los apuntes ponía «strong o»: es long o.",
+   "type": "Pronunciación · Consonante simple + vocal",
+   "en": "Vocal + una consonante + vocal → normalmente larga"
+  },
+  {
+   "id": "pr_bitten",
+   "word": "bitten",
+   "term": "bitten",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Mordido (participio de bite)",
+   "uk": "/ˈbɪtn/",
+   "us": "/ˈbɪtn/",
+   "ph": "/ˈbɪtn/",
+   "pat": "DBL",
+   "vowel": "i",
+   "len": "short",
+   "pair": "pr_biter",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_biter",
+   "word": "biter",
+   "term": "biter",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Que muerde (persona o animal)",
+   "uk": "/ˈbaɪtə/",
+   "us": "/ˈbaɪtər/",
+   "ph": "/ˈbaɪtə/",
+   "pat": "SGL",
+   "vowel": "i",
+   "len": "long",
+   "pair": "pr_bitten",
+   "type": "Pronunciación · Consonante simple + vocal",
+   "en": "Vocal + una consonante + vocal → normalmente larga"
+  },
+  {
+   "id": "pr_sitting",
+   "word": "sitting",
+   "term": "sitting",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Sentado; sesión",
+   "uk": "/ˈsɪtɪŋ/",
+   "us": "/ˈsɪtɪŋ/",
+   "ph": "/ˈsɪtɪŋ/",
+   "pat": "DBL",
+   "vowel": "i",
+   "len": "short",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_tapping",
+   "word": "tapping",
+   "term": "tapping",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Dando golpecitos",
+   "uk": "/ˈtæpɪŋ/",
+   "us": "/ˈtæpɪŋ/",
+   "ph": "/ˈtæpɪŋ/",
+   "pat": "DBL",
+   "vowel": "a",
+   "len": "short",
+   "pair": "pr_taping",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_taping",
+   "word": "taping",
+   "term": "taping",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Grabando; pegando con cinta",
+   "uk": "/ˈteɪpɪŋ/",
+   "us": "/ˈteɪpɪŋ/",
+   "ph": "/ˈteɪpɪŋ/",
+   "pat": "SGL",
+   "vowel": "a",
+   "len": "long",
+   "pair": "pr_tapping",
+   "type": "Pronunciación · Consonante simple + vocal",
+   "en": "Vocal + una consonante + vocal → normalmente larga"
+  },
+  {
+   "id": "pr_running",
+   "word": "running",
+   "term": "running",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Corriendo; funcionando",
+   "uk": "/ˈrʌnɪŋ/",
+   "us": "/ˈrʌnɪŋ/",
+   "ph": "/ˈrʌnɪŋ/",
+   "pat": "DBL",
+   "vowel": "u",
+   "len": "short",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_ruling",
+   "word": "ruling",
+   "term": "ruling",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Fallo, resolución (judicial)",
+   "uk": "/ˈruːlɪŋ/",
+   "us": "/ˈruːlɪŋ/",
+   "ph": "/ˈruːlɪŋ/",
+   "pat": "SGL",
+   "vowel": "u",
+   "len": "long",
+   "snd": {
+    "uk": "/uː/",
+    "us": "/uː/"
+   },
+   "note": "La u larga suena /uː/ («ruu») en rule, ruling; /juː/ («kiuu») en cute, cuter.",
+   "type": "Pronunciación · Consonante simple + vocal",
+   "en": "Vocal + una consonante + vocal → normalmente larga"
+  },
+  {
+   "id": "pr_cutting",
+   "word": "cutting",
+   "term": "cutting",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Cortando; recorte",
+   "uk": "/ˈkʌtɪŋ/",
+   "us": "/ˈkʌtɪŋ/",
+   "ph": "/ˈkʌtɪŋ/",
+   "pat": "DBL",
+   "vowel": "u",
+   "len": "short",
+   "pair": "pr_cuter",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_cuter",
+   "word": "cuter",
+   "term": "cuter",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Más mono, más bonito",
+   "uk": "/ˈkjuːtə/",
+   "us": "/ˈkjuːtər/",
+   "ph": "/ˈkjuːtə/",
+   "pat": "SGL",
+   "vowel": "u",
+   "len": "long",
+   "pair": "pr_cutting",
+   "snd": {
+    "uk": "/juː/",
+    "us": "/juː/"
+   },
+   "type": "Pronunciación · Consonante simple + vocal",
+   "en": "Vocal + una consonante + vocal → normalmente larga"
+  },
+  {
+   "id": "pr_robbing",
+   "word": "robbing",
+   "term": "robbing",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Robando",
+   "uk": "/ˈrɒbɪŋ/",
+   "us": "/ˈrɑːbɪŋ/",
+   "ph": "/ˈrɒbɪŋ/",
+   "pat": "DBL",
+   "vowel": "o",
+   "len": "short",
+   "pair": "pr_robing",
+   "type": "Pronunciación · Consonante doble",
+   "en": "Vocal + consonante doble → vocal corta"
+  },
+  {
+   "id": "pr_robing",
+   "word": "robing",
+   "term": "robing",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Poniéndose la toga (poco frecuente)",
+   "uk": "/ˈrəʊbɪŋ/",
+   "us": "/ˈroʊbɪŋ/",
+   "ph": "/ˈrəʊbɪŋ/",
+   "pat": "SGL",
+   "vowel": "o",
+   "len": "long",
+   "pair": "pr_robbing",
+   "type": "Pronunciación · Consonante simple + vocal",
+   "en": "Vocal + una consonante + vocal → normalmente larga"
+  },
+  {
+   "id": "pr_bit",
+   "word": "bit",
+   "term": "bit",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Trozo; mordió (pasado de bite)",
+   "uk": "/bɪt/",
+   "us": "/bɪt/",
+   "ph": "/bɪt/",
+   "pat": "CVC",
+   "vowel": "i",
+   "len": "short",
+   "pair": "pr_bite",
+   "type": "Pronunciación · CVC",
+   "en": "Consonante + vocal + consonante → vocal corta"
+  },
+  {
+   "id": "pr_bite",
+   "word": "bite",
+   "term": "bite",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Morder; mordisco",
+   "uk": "/baɪt/",
+   "us": "/baɪt/",
+   "ph": "/baɪt/",
+   "pat": "CVCe",
+   "vowel": "i",
+   "len": "long",
+   "pair": "pr_bit",
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_pin",
+   "word": "pin",
+   "term": "pin",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Alfiler; clavija",
+   "uk": "/pɪn/",
+   "us": "/pɪn/",
+   "ph": "/pɪn/",
+   "pat": "CVC",
+   "vowel": "i",
+   "len": "short",
+   "pair": "pr_pine",
+   "type": "Pronunciación · CVC",
+   "en": "Consonante + vocal + consonante → vocal corta"
+  },
+  {
+   "id": "pr_pine",
+   "word": "pine",
+   "term": "pine",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Pino",
+   "uk": "/paɪn/",
+   "us": "/paɪn/",
+   "ph": "/paɪn/",
+   "pat": "CVCe",
+   "vowel": "i",
+   "len": "long",
+   "pair": "pr_pin",
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_hop",
+   "word": "hop",
+   "term": "hop",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Saltar a la pata coja; lúpulo",
+   "uk": "/hɒp/",
+   "us": "/hɑːp/",
+   "ph": "/hɒp/",
+   "pat": "CVC",
+   "vowel": "o",
+   "len": "short",
+   "pair": "pr_hope",
+   "type": "Pronunciación · CVC",
+   "en": "Consonante + vocal + consonante → vocal corta"
+  },
+  {
+   "id": "pr_hope",
+   "word": "hope",
+   "term": "hope",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Esperanza; esperar",
+   "uk": "/həʊp/",
+   "us": "/hoʊp/",
+   "ph": "/həʊp/",
+   "pat": "CVCe",
+   "vowel": "o",
+   "len": "long",
+   "pair": "pr_hop",
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_cut",
+   "word": "cut",
+   "term": "cut",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Cortar; corte",
+   "uk": "/kʌt/",
+   "us": "/kʌt/",
+   "ph": "/kʌt/",
+   "pat": "CVC",
+   "vowel": "u",
+   "len": "short",
+   "pair": "pr_cute",
+   "type": "Pronunciación · CVC",
+   "en": "Consonante + vocal + consonante → vocal corta"
+  },
+  {
+   "id": "pr_cute",
+   "word": "cute",
+   "term": "cute",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Mono, bonito",
+   "uk": "/kjuːt/",
+   "us": "/kjuːt/",
+   "ph": "/kjuːt/",
+   "pat": "CVCe",
+   "vowel": "u",
+   "len": "long",
+   "pair": "pr_cut",
+   "snd": {
+    "uk": "/juː/",
+    "us": "/juː/"
+   },
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_kit",
+   "word": "kit",
+   "term": "kit",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Equipo, kit",
+   "uk": "/kɪt/",
+   "us": "/kɪt/",
+   "ph": "/kɪt/",
+   "pat": "CVC",
+   "vowel": "i",
+   "len": "short",
+   "pair": "pr_kite",
+   "type": "Pronunciación · CVC",
+   "en": "Consonante + vocal + consonante → vocal corta"
+  },
+  {
+   "id": "pr_kite",
+   "word": "kite",
+   "term": "kite",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Cometa",
+   "uk": "/kaɪt/",
+   "us": "/kaɪt/",
+   "ph": "/kaɪt/",
+   "pat": "CVCe",
+   "vowel": "i",
+   "len": "long",
+   "pair": "pr_kit",
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_cap",
+   "word": "cap",
+   "term": "cap",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Gorra; tapón",
+   "uk": "/kæp/",
+   "us": "/kæp/",
+   "ph": "/kæp/",
+   "pat": "CVC",
+   "vowel": "a",
+   "len": "short",
+   "pair": "pr_cape",
+   "type": "Pronunciación · CVC",
+   "en": "Consonante + vocal + consonante → vocal corta"
+  },
+  {
+   "id": "pr_cape",
+   "word": "cape",
+   "term": "cape",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Capa; cabo (geografía)",
+   "uk": "/keɪp/",
+   "us": "/keɪp/",
+   "ph": "/keɪp/",
+   "pat": "CVCe",
+   "vowel": "a",
+   "len": "long",
+   "pair": "pr_cap",
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_fin",
+   "word": "fin",
+   "term": "fin",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Aleta",
+   "uk": "/fɪn/",
+   "us": "/fɪn/",
+   "ph": "/fɪn/",
+   "pat": "CVC",
+   "vowel": "i",
+   "len": "short",
+   "pair": "pr_fine",
+   "note": "Empieza por /f/ y termina en /n/: no suena como thing /θɪŋ/.",
+   "type": "Pronunciación · CVC",
+   "en": "Consonante + vocal + consonante → vocal corta"
+  },
+  {
+   "id": "pr_fine",
+   "word": "fine",
+   "term": "fine",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Bien; multa; fino",
+   "uk": "/faɪn/",
+   "us": "/faɪn/",
+   "ph": "/faɪn/",
+   "pat": "CVCe",
+   "vowel": "i",
+   "len": "long",
+   "pair": "pr_fin",
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_rob",
+   "word": "rob",
+   "term": "rob",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Robar (a alguien)",
+   "uk": "/rɒb/",
+   "us": "/rɑːb/",
+   "ph": "/rɒb/",
+   "pat": "CVC",
+   "vowel": "o",
+   "len": "short",
+   "pair": "pr_robe",
+   "type": "Pronunciación · CVC",
+   "en": "Consonante + vocal + consonante → vocal corta"
+  },
+  {
+   "id": "pr_robe",
+   "word": "robe",
+   "term": "robe",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Bata; toga",
+   "uk": "/rəʊb/",
+   "us": "/roʊb/",
+   "ph": "/rəʊb/",
+   "pat": "CVCe",
+   "vowel": "o",
+   "len": "long",
+   "pair": "pr_rob",
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_tape",
+   "word": "tape",
+   "term": "tape",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Cinta",
+   "uk": "/teɪp/",
+   "us": "/teɪp/",
+   "ph": "/teɪp/",
+   "pat": "CVCe",
+   "vowel": "a",
+   "len": "long",
+   "type": "Pronunciación · CVCe",
+   "en": "La e final es muda y alarga la vocal"
+  },
+  {
+   "id": "pr_ball",
+   "word": "ball",
+   "term": "ball",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Pelota",
+   "uk": "/bɔːl/",
+   "us": "/bɔːl/",
+   "ph": "/bɔːl/",
+   "pat": "EXC",
+   "vowel": "a",
+   "len": "exc",
+   "snd": {
+    "uk": "/ɔː/",
+    "us": "/ɔː/"
+   },
+   "pred": {
+    "uk": "/æ/",
+    "us": "/æ/"
+   },
+   "note": "a + ll suena /ɔː/, no /æ/.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_call",
+   "word": "call",
+   "term": "call",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Llamar; llamada",
+   "uk": "/kɔːl/",
+   "us": "/kɔːl/",
+   "ph": "/kɔːl/",
+   "pat": "EXC",
+   "vowel": "a",
+   "len": "exc",
+   "snd": {
+    "uk": "/ɔː/",
+    "us": "/ɔː/"
+   },
+   "pred": {
+    "uk": "/æ/",
+    "us": "/æ/"
+   },
+   "note": "a + ll suena /ɔː/.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_tall",
+   "word": "tall",
+   "term": "tall",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Alto (persona, edificio)",
+   "uk": "/tɔːl/",
+   "us": "/tɔːl/",
+   "ph": "/tɔːl/",
+   "pat": "EXC",
+   "vowel": "a",
+   "len": "exc",
+   "snd": {
+    "uk": "/ɔː/",
+    "us": "/ɔː/"
+   },
+   "pred": {
+    "uk": "/æ/",
+    "us": "/æ/"
+   },
+   "note": "a + ll suena /ɔː/.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_roll",
+   "word": "roll",
+   "term": "roll",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Rollo; rodar",
+   "uk": "/rəʊl/",
+   "us": "/roʊl/",
+   "ph": "/rəʊl/",
+   "pat": "EXC",
+   "vowel": "o",
+   "len": "exc",
+   "snd": {
+    "uk": "/əʊ/",
+    "us": "/oʊ/"
+   },
+   "pred": {
+    "uk": "/ɒ/",
+    "us": "/ɑː/"
+   },
+   "note": "o + ll: o larga.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_toll",
+   "word": "toll",
+   "term": "toll",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Peaje",
+   "uk": "/təʊl/",
+   "us": "/toʊl/",
+   "ph": "/təʊl/",
+   "pat": "EXC",
+   "vowel": "o",
+   "len": "exc",
+   "snd": {
+    "uk": "/əʊ/",
+    "us": "/oʊ/"
+   },
+   "pred": {
+    "uk": "/ɒ/",
+    "us": "/ɑː/"
+   },
+   "note": "o + ll: o larga.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_poll",
+   "word": "poll",
+   "term": "poll",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Encuesta; votación",
+   "uk": "/pəʊl/",
+   "us": "/poʊl/",
+   "ph": "/pəʊl/",
+   "pat": "EXC",
+   "vowel": "o",
+   "len": "exc",
+   "snd": {
+    "uk": "/əʊ/",
+    "us": "/oʊ/"
+   },
+   "pred": {
+    "uk": "/ɒ/",
+    "us": "/ɑː/"
+   },
+   "note": "o + ll: o larga.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_class",
+   "word": "class",
+   "term": "class",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Clase",
+   "uk": "/klɑːs/",
+   "us": "/klæs/",
+   "ph": "/klɑːs/",
+   "pat": "EXC",
+   "vowel": "a",
+   "len": "exc",
+   "snd": {
+    "uk": "/ɑː/",
+    "us": "/æ/"
+   },
+   "pred": {
+    "uk": "/æ/",
+    "us": "/æ/"
+   },
+   "note": "a + ss: /ɑː/ en inglés británico, /æ/ en americano.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_grass",
+   "word": "grass",
+   "term": "grass",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Hierba, césped",
+   "uk": "/ɡrɑːs/",
+   "us": "/ɡræs/",
+   "ph": "/ɡrɑːs/",
+   "pat": "EXC",
+   "vowel": "a",
+   "len": "exc",
+   "snd": {
+    "uk": "/ɑː/",
+    "us": "/æ/"
+   },
+   "pred": {
+    "uk": "/æ/",
+    "us": "/æ/"
+   },
+   "note": "a + ss: /ɑː/ en UK, /æ/ en US.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_pass",
+   "word": "pass",
+   "term": "pass",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Pasar; aprobar",
+   "uk": "/pɑːs/",
+   "us": "/pæs/",
+   "ph": "/pɑːs/",
+   "pat": "EXC",
+   "vowel": "a",
+   "len": "exc",
+   "snd": {
+    "uk": "/ɑː/",
+    "us": "/æ/"
+   },
+   "pred": {
+    "uk": "/æ/",
+    "us": "/æ/"
+   },
+   "note": "a + ss: /ɑː/ en UK, /æ/ en US.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_pull",
+   "word": "pull",
+   "term": "pull",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Tirar (de algo)",
+   "uk": "/pʊl/",
+   "us": "/pʊl/",
+   "ph": "/pʊl/",
+   "pat": "EXC",
+   "vowel": "u",
+   "len": "exc",
+   "snd": {
+    "uk": "/ʊ/",
+    "us": "/ʊ/"
+   },
+   "pred": {
+    "uk": "/ʌ/",
+    "us": "/ʌ/"
+   },
+   "note": "u + ll suena /ʊ/, no /ʌ/.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_full",
+   "word": "full",
+   "term": "full",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Lleno",
+   "uk": "/fʊl/",
+   "us": "/fʊl/",
+   "ph": "/fʊl/",
+   "pat": "EXC",
+   "vowel": "u",
+   "len": "exc",
+   "snd": {
+    "uk": "/ʊ/",
+    "us": "/ʊ/"
+   },
+   "pred": {
+    "uk": "/ʌ/",
+    "us": "/ʌ/"
+   },
+   "note": "u + ll suena /ʊ/.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_push",
+   "word": "push",
+   "term": "push",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Empujar",
+   "uk": "/pʊʃ/",
+   "us": "/pʊʃ/",
+   "ph": "/pʊʃ/",
+   "pat": "EXC",
+   "vowel": "u",
+   "len": "exc",
+   "snd": {
+    "uk": "/ʊ/",
+    "us": "/ʊ/"
+   },
+   "pred": {
+    "uk": "/ʌ/",
+    "us": "/ʌ/"
+   },
+   "note": "u + sh suena /ʊ/.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_child",
+   "word": "child",
+   "term": "child",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Niño, niña",
+   "uk": "/tʃaɪld/",
+   "us": "/tʃaɪld/",
+   "ph": "/tʃaɪld/",
+   "pat": "EXC",
+   "vowel": "i",
+   "len": "exc",
+   "snd": {
+    "uk": "/aɪ/",
+    "us": "/aɪ/"
+   },
+   "pred": {
+    "uk": "/ɪ/",
+    "us": "/ɪ/"
+   },
+   "note": "-ild: vocal larga aunque sigan dos consonantes.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_kind",
+   "word": "kind",
+   "term": "kind",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Amable; tipo",
+   "uk": "/kaɪnd/",
+   "us": "/kaɪnd/",
+   "ph": "/kaɪnd/",
+   "pat": "EXC",
+   "vowel": "i",
+   "len": "exc",
+   "snd": {
+    "uk": "/aɪ/",
+    "us": "/aɪ/"
+   },
+   "pred": {
+    "uk": "/ɪ/",
+    "us": "/ɪ/"
+   },
+   "note": "-ind: vocal larga.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_cold",
+   "word": "cold",
+   "term": "cold",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Frío",
+   "uk": "/kəʊld/",
+   "us": "/koʊld/",
+   "ph": "/kəʊld/",
+   "pat": "EXC",
+   "vowel": "o",
+   "len": "exc",
+   "snd": {
+    "uk": "/əʊ/",
+    "us": "/oʊ/"
+   },
+   "pred": {
+    "uk": "/ɒ/",
+    "us": "/ɑː/"
+   },
+   "note": "-old: vocal larga.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_most",
+   "word": "most",
+   "term": "most",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "La mayoría; más",
+   "uk": "/məʊst/",
+   "us": "/moʊst/",
+   "ph": "/məʊst/",
+   "pat": "EXC",
+   "vowel": "o",
+   "len": "exc",
+   "snd": {
+    "uk": "/əʊ/",
+    "us": "/oʊ/"
+   },
+   "pred": {
+    "uk": "/ɒ/",
+    "us": "/ɑː/"
+   },
+   "note": "-ost: vocal larga.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_have",
+   "word": "have",
+   "term": "have",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Tener; haber",
+   "uk": "/hæv/",
+   "us": "/hæv/",
+   "ph": "/hæv/",
+   "pat": "EXC",
+   "vowel": "a",
+   "len": "exc",
+   "snd": {
+    "uk": "/æ/",
+    "us": "/æ/"
+   },
+   "pred": {
+    "uk": "/eɪ/",
+    "us": "/eɪ/"
+   },
+   "note": "La e final no alarga: vocal corta.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_give",
+   "word": "give",
+   "term": "give",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Dar",
+   "uk": "/ɡɪv/",
+   "us": "/ɡɪv/",
+   "ph": "/ɡɪv/",
+   "pat": "EXC",
+   "vowel": "i",
+   "len": "exc",
+   "snd": {
+    "uk": "/ɪ/",
+    "us": "/ɪ/"
+   },
+   "pred": {
+    "uk": "/aɪ/",
+    "us": "/aɪ/"
+   },
+   "note": "La e final no alarga: vocal corta.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_love",
+   "word": "love",
+   "term": "love",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Querer; amor",
+   "uk": "/lʌv/",
+   "us": "/lʌv/",
+   "ph": "/lʌv/",
+   "pat": "EXC",
+   "vowel": "o",
+   "len": "exc",
+   "snd": {
+    "uk": "/ʌ/",
+    "us": "/ʌ/"
+   },
+   "pred": {
+    "uk": "/əʊ/",
+    "us": "/oʊ/"
+   },
+   "note": "La e final no alarga: la o suena /ʌ/.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
+  },
+  {
+   "id": "pr_come",
+   "word": "come",
+   "term": "come",
+   "cat": "pron",
+   "lesson": "pr1",
+   "es": "Venir",
+   "uk": "/kʌm/",
+   "us": "/kʌm/",
+   "ph": "/kʌm/",
+   "pat": "EXC",
+   "vowel": "o",
+   "len": "exc",
+   "snd": {
+    "uk": "/ʌ/",
+    "us": "/ʌ/"
+   },
+   "pred": {
+    "uk": "/əʊ/",
+    "us": "/oʊ/"
+   },
+   "note": "La e final no alarga: la o suena /ʌ/.",
+   "type": "Pronunciación · Excepción",
+   "en": "La regla no lo explica: hay que memorizarla"
   }
  ]
 }

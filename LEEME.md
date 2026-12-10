@@ -33,3 +33,10 @@ Cada vez que el artefacto se republica, la sesión de Claude que mantiene este r
 4. Si `republish_artifact` es `true` (o se añadieron términos), republica el artefacto **con la página de `dist/artifact.html` ya sincronizada**, nunca con una página anterior a la del artefacto, con el `vocab.json` fusionado para que el proyecto vea lo mismo.
 
 Además hay una comprobación diaria de respaldo por si algún aviso no llegara.
+
+## Módulo PRONUNCIACIÓN (desde v2026.12.10)
+Datos en `vocab.json`: `PRON_META` (vocales de referencia UK/US, patrones y lecciones) y `PRON` (palabras).
+Para añadir una clase nueva: una lección en `PRON_META.lessons` (id, date, title, subtitle, source, sections con `p` o `table`)
+y sus palabras en `PRON` con `lesson` = id de la lección. Campos: `id` único `pr_*`, `word`, `es`, `uk`, `us` (IPA),
+`pat` (clave de `patterns`), `vowel` + `len` (short|long|exc) para el quiz, `pair` (pareja mínima recíproca),
+`snd`/`pred` {uk,us} para sonidos especiales y excepciones. `node tools/validate.js` lo comprueba todo.
