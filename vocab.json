@@ -1,7 +1,7 @@
 {
- "version": "2026.12.10",
- "updated": "2026-12-10",
- "notes": "Nuevo módulo «PRONUNCIACIÓN» (clase del 09/12/2026, double consonant rule): 60 palabras con IPA británica y americana, 15 parejas mínimas con audio y 20 excepciones. Tres ejercicios: ¿corta o larga?, escucha y elige, excepciones. Vocabulario general sin cambios: 360 + 204 (9 verbos).",
+ "version": "2026.12.11",
+ "updated": "2026-12-11",
+ "notes": "+46 términos: clase 02/12/2026 «Dare & daredevils» (28 fichas: dare, sheer/shear, thorough, grab/grasp/grip/seize/clutch/cling…, ids ev60–ev87) y chats del 10–11/12/2026 (18 fichas: still outstanding, have yet to, intend to, headcount, flag, surgical guide, temporary crown, drag on, sort out…). Notas ampliadas en come across, look into, take through, make up for (9 verbos) y en equipment y otherwise. Total 406 + 204 (9 verbos), todos con IPA.",
  "CATS": {
   "general": {
    "label": "General English",
@@ -719,6 +719,18 @@
    "es": "Destacar o ser claramente superior o notable",
    "ex": "Our depollution process stands out for its compliance record in Asturias.",
    "ph": "/stænd aʊt/"
+  },
+  {
+   "id": "pv_out08",
+   "term": "sort out",
+   "type": "Phrasal Verb · OUT",
+   "cat": "phrasal",
+   "prep": "OUT",
+   "en": "to deal with a problem or situation successfully; to organise or tidy something",
+   "es": "Solucionar, arreglar; organizar, ordenar",
+   "ex": "How are we going to sort out this situation before the audit?",
+   "note": "'How are we going to make up this situation?' ✗ → sort out (natural, UK) · deal with / handle (neutro) · resolve (formal, correos) · fix (informal). make up = inventar, reconciliarse o constituir; make up for = compensar (How are we going to make up for the delay?). Separable: sort it out. Chat 10/12/2026.",
+   "ph": "/sɔːt aʊt/"
   },
   {
    "id": "pv_off01",
@@ -1857,7 +1869,8 @@
    "en": "Introduces the negative consequence if the condition is not met; means 'if not'",
    "es": "de lo contrario — consecuencia negativa si no se cumple la condición",
    "ex": "The dosing pump must be calibrated monthly. Otherwise, the chemical dose will drift out of specification.",
-   "ph": "/ˈʌðəwaɪz/"
+   "ph": "/ˈʌðəwaɪz/",
+   "note": "Chat 11/12/2026: sustituye frases largas como 'If we don't make something in this way' → Otherwise, we will face serious maintenance problems. Segundo sentido: aparte de eso (The report is late but otherwise fine). Informal: or else."
   },
   {
    "id": "cc_cmp01",
@@ -3559,6 +3572,513 @@
    "ph": "/ˈkʌmftəbli ɒf/"
   },
   {
+   "id": "ev60",
+   "term": "to dare (to) do something",
+   "type": "Verbo (semi-modal)",
+   "cat": "everyday",
+   "en": "to be brave enough to do something risky, difficult or that others may not like",
+   "es": "Atreverse a, osar",
+   "ex": "Nobody dared (to) switch off the main pump without the shift manager.",
+   "note": "Dos usos. (1) Verbo normal: 'He doesn't dare to ask', 'Did you dare to tell him?' (el 'to' es opcional en negativas y preguntas). (2) Modal, más británico y formal: 'He dare not ask', 'Dare I ask?' (sin 'to', sin -s, sin do). Pasado: dared. Falso amigo fonético: no se pronuncia como 'dar'. Clase 02/12/2026.",
+   "ph": "/deə/"
+  },
+  {
+   "id": "ev61",
+   "term": "How dare you!",
+   "type": "Expresión fija",
+   "cat": "everyday",
+   "en": "used to show anger or shock at something rude or unacceptable that someone did",
+   "es": "¡Cómo te atreves!",
+   "ex": "How dare you sign that permit without inspecting the trench?",
+   "note": "Siempre sin 'to' y sin -s: 'How dare she!', no 'How dares she'. Puede seguir un verbo: 'How dare you speak to me like that!' Tono muy fuerte; en reuniones mejor algo más suave ('I find that unacceptable'). Clase 02/12/2026.",
+   "ph": "/ˌhaʊ ˈdeə juː/"
+  },
+  {
+   "id": "ev62",
+   "term": "Don't you dare!",
+   "type": "Expresión fija",
+   "cat": "everyday",
+   "en": "a strong warning telling someone not to do something",
+   "es": "¡Ni se te ocurra!, ¡No te atrevas!",
+   "ex": "Don't you dare bypass that interlock.",
+   "note": "Lleva sujeto 'you' tras don't (raro en imperativos). Con verbo sin 'to': 'Don't you dare touch it!' Clase 02/12/2026.",
+   "ph": "/ˌdəʊnt ju ˈdeə/"
+  },
+  {
+   "id": "ev63",
+   "term": "I dare you (to do something)",
+   "type": "Verbo + objeto",
+   "cat": "everyday",
+   "en": "to challenge someone to do something dangerous or embarrassing, to prove they are brave",
+   "es": "Te reto a..., a que no te atreves a...",
+   "ex": "I dare you to jump into the river in December.",
+   "confusionWith": "TO DARE (atreverse uno mismo)",
+   "note": "Aquí el 'to' es obligatorio: dare + persona + to + verbo. Intensificado: 'I double dare you'. Sinónimo neutro: challenge someone to. Clase 02/12/2026.",
+   "ph": "/aɪ ˈdeə juː/"
+  },
+  {
+   "id": "ev64",
+   "term": "a dare",
+   "type": "Sustantivo",
+   "cat": "everyday",
+   "en": "a challenge to do something risky or silly to show you are not afraid",
+   "es": "Un reto, una apuesta (de valor)",
+   "ex": "He climbed the water tower for a dare.",
+   "note": "UK: for a dare; US: on a dare. Juego: 'truth or dare' (verdad o reto). Clase 02/12/2026.",
+   "ph": "/ə ˈdeə/"
+  },
+  {
+   "id": "ev65",
+   "term": "I daresay / I dare say",
+   "type": "Expresión (formal UK)",
+   "cat": "everyday",
+   "en": "I suppose; it is probably true",
+   "es": "Supongo que, me atrevería a decir que",
+   "ex": "I daresay the contractor will ask for more time.",
+   "note": "No tiene nada de valentía: solo suaviza una opinión. Algo anticuado y británico. Se escribe junto o separado. Clase 02/12/2026.",
+   "ph": "/aɪ ˌdeəˈseɪ/"
+  },
+  {
+   "id": "ev66",
+   "term": "daren't / dare not",
+   "type": "Verbo modal (negativa)",
+   "cat": "everyday",
+   "en": "to not be brave enough to do something",
+   "es": "No atreverse a",
+   "ex": "I daren't tell the regulator before we have the lab results.",
+   "note": "Forma modal británica, sin 'to'. Equivalente común: 'I don't dare (to) tell...'. Pasado: 'dared not' o 'didn't dare (to)'. Pronunciación /deənt/. Clase 02/12/2026.",
+   "ph": "/deənt/"
+  },
+  {
+   "id": "ev67",
+   "term": "daring",
+   "type": "Adjetivo / Sustantivo",
+   "cat": "everyday",
+   "en": "(adj) brave and willing to take risks; new and original | (noun) courage to take risks",
+   "es": "Atrevido, audaz | audacia",
+   "ex": "It was a daring design for a small treatment plant.",
+   "note": "Matiz positivo o neutro: a daring rescue, a daring idea. Adverbio: daringly. Clase 02/12/2026.",
+   "ph": "/ˈdeərɪŋ/"
+  },
+  {
+   "id": "ev68",
+   "term": "daredevil",
+   "type": "Sustantivo / Adjetivo",
+   "cat": "everyday",
+   "en": "a person who enjoys doing dangerous things, often to impress others",
+   "es": "Temerario, atrevido, 'kamikaze'",
+   "ex": "He was a daredevil on the motorbike, but very careful at work.",
+   "note": "dare + devil. Como adjetivo: daredevil stunts, a daredevil pilot. Abstracto: daredevilry (UK) / daredeviltry (US). En seguridad laboral tiene connotación negativa. Clase 02/12/2026.",
+   "ph": "/ˈdeədevl/"
+  },
+  {
+   "id": "ev69",
+   "term": "reckless",
+   "type": "Adjetivo",
+   "cat": "everyday",
+   "en": "doing something dangerous without thinking about the consequences",
+   "es": "Imprudente, temerario",
+   "ex": "Reckless driving inside the yard is a dismissal offence.",
+   "confusionWith": "DARING / BOLD (riesgo calculado, tono positivo)",
+   "note": "Siempre negativo. Escala de tono: bold (+) > daring (+/=) > daredevil (=/−) > reckless (−). Adverbio: recklessly. Clase 02/12/2026.",
+   "ph": "/ˈrekləs/"
+  },
+  {
+   "id": "ev70",
+   "term": "thrill-seeker",
+   "type": "Sustantivo",
+   "cat": "everyday",
+   "en": "a person who looks for exciting and dangerous experiences",
+   "es": "Buscador de emociones fuertes",
+   "ex": "Bungee jumping attracts thrill-seekers from all over Europe.",
+   "note": "Informal parecido: adrenaline junkie. Verbo base: to seek a thrill. Adjetivo: thrilling. Clase 02/12/2026.",
+   "ph": "/ˈθrɪl ˌsiːkə/"
+  },
+  {
+   "id": "ev71",
+   "term": "sheer",
+   "type": "Adjetivo",
+   "cat": "everyday",
+   "en": "(1) complete, pure, nothing but (intensifier) | (2) very steep, almost vertical | (3) (fabric) very thin, see-through",
+   "es": "(1) Puro, mero, absoluto | (2) Escarpado, vertical, a pico | (3) Transparente, fino",
+   "ex": "It was sheer luck that nobody fell into the clarifier.",
+   "confusionWith": "SHEAR (cortar; esfuerzo cortante)",
+   "note": "Sentido 1 solo delante del sustantivo: sheer luck, sheer madness, sheer nerve (puro descaro/valor), sheer volume, by sheer chance. No se dice 'the luck was sheer'. Sentido 2: a sheer drop / cliff (unión con daredevils: 'a sheer drop of 200 m'). Sentido 3: sheer curtains. Homófono de shear: /ʃɪə/. Clase 02/12/2026.",
+   "ph": "/ʃɪə/"
+  },
+  {
+   "id": "ev72",
+   "term": "shear",
+   "type": "Verbo / Sustantivo (técnico)",
+   "cat": "everyday",
+   "en": "(verb) to cut with a large cutting tool; to cut wool from a sheep | (noun, engineering) force that makes layers slide over each other",
+   "es": "Cizallar, esquilar | cizalla; esfuerzo cortante",
+   "ex": "Polymer flocs break up under high shear in the pump.",
+   "confusionWith": "SHEER (puro; escarpado; transparente)",
+   "note": "Misma pronunciación que sheer (/ʃɪə/), distinto significado. Técnico: shear stress, shear rate, high-shear mixing, shear-thinning sludge (lodo pseudoplástico). ELV/chatarra: scrap shear, alligator shear (cizalla de cocodrilo). Participio: sheared / shorn (lana). Plural herramienta: shears (tijeras grandes). Clase 02/12/2026.",
+   "ph": "/ʃɪə/"
+  },
+  {
+   "id": "ev73",
+   "term": "immense",
+   "type": "Adjetivo (no graduable)",
+   "cat": "everyday",
+   "en": "extremely large or great in size, amount or degree",
+   "es": "Inmenso, enorme",
+   "ex": "The team was under immense pressure during the flood.",
+   "note": "Ortografía: doble m (no 'inmense', influencia de 'inmenso'). No graduable: no 'very immense'; sí 'absolutely / truly immense'. Colocaciones: immense pressure, immense value, of immense importance, an immense amount of. Adverbio muy usado: immensely (immensely grateful, I enjoyed it immensely). Sustantivo: immensity (the sheer immensity of the dam). Escala: big < huge < enormous ≈ immense; vast = extensión (a vast area). Clase 02/12/2026.",
+   "ph": "/ɪˈmens/"
+  },
+  {
+   "id": "ev74",
+   "term": "along",
+   "type": "Preposición / Adverbio",
+   "cat": "everyday",
+   "en": "(1) following the length of something | (2) moving forward | (3) together with someone or something",
+   "es": "(1) A lo largo de, por | (2) Hacia delante | (3) Con, consigo",
+   "ex": "The crew walked along the pipeline looking for leaks.",
+   "confusionWith": "THROUGHOUT (a lo largo de un periodo de tiempo)",
+   "note": "Error típico: 'along the year' → throughout the year. Along = espacio (along the river, along the road, along the fence); throughout = tiempo. Expresiones: along with (junto con, además de), all along (desde el principio: 'I knew it all along'), along the lines of (algo así como), further along (más avanzado). Phrasal verbs: get along (with) = llevarse bien; go along with = estar de acuerdo / seguir la corriente; come along = venir / progresar ('How's the project coming along?'); bring sb along = traer a alguien. No confundir con 'long'. Clase 02/12/2026.",
+   "ph": "/əˈlɒŋ/"
+  },
+  {
+   "id": "ev75",
+   "term": "to embrace uncertainty",
+   "type": "Colocación",
+   "cat": "everyday",
+   "en": "to accept that you cannot know or control everything, and act anyway with an open mind",
+   "es": "Aceptar la incertidumbre, convivir con ella",
+   "ex": "In a tender with unclear specs, you have to embrace uncertainty and price the risk.",
+   "note": "embrace = (1) abrazar | (2) aceptar con ganas: embrace change, embrace new technology, embrace an idea | (3) incluir, abarcar. Lo contrario: avoid / fear uncertainty. Tono positivo, muy usado en management y desarrollo personal. Une con el tema daredevils: un daredevil abraza el riesgo, no solo la incertidumbre. Clase 02/12/2026.",
+   "ph": "/ɪmˈbreɪs ʌnˈsɜːtnti/"
+  },
+  {
+   "id": "ev76",
+   "term": "uncertainty",
+   "type": "Sustantivo",
+   "cat": "everyday",
+   "en": "the state of not being sure about something; (science) the range within which a measured value lies",
+   "es": "Incertidumbre",
+   "ex": "The lab reports ammonia at 0.42 mg/L with an expanded uncertainty of ±0.03 mg/L.",
+   "note": "Ortografía: un-cer-tain-ty (no 'uncertanty'; lleva 'ai' como certain). Incontable en general ('There is a lot of uncertainty'); contable para incertidumbres concretas ('the uncertainties of the project'). Colocaciones: face / deal with / reduce uncertainty, a great deal of uncertainty, uncertainty about / over. Técnico (laboratorio, ISO/IEC 17025): measurement uncertainty, expanded uncertainty (U, k=2). Adjetivo: uncertain. Clase 02/12/2026.",
+   "ph": "/ʌnˈsɜːtnti/"
+  },
+  {
+   "id": "ev77",
+   "term": "feat",
+   "type": "Sustantivo",
+   "cat": "everyday",
+   "en": "an achievement that needs great courage, skill or strength",
+   "es": "Hazaña, proeza, logro",
+   "ex": "Restoring water supply to the whole district in 48 hours was no mean feat.",
+   "confusionWith": "FEET (pies), mismo sonido /fiːt/",
+   "note": "Colocaciones: a remarkable / impressive / incredible feat, a feat of engineering (obra de ingeniería admirable), feats of strength, daring feats, death-defying feats (hazañas que desafían la muerte: vocabulario típico de daredevils). Expresión: no mean feat / no small feat = todo un logro (understatement británico). En música, 'feat.' = featuring (con la colaboración de). Clase 02/12/2026.",
+   "ph": "/fiːt/"
+  },
+  {
+   "id": "ev78",
+   "term": "to go pear-shaped",
+   "type": "Idiom (informal UK)",
+   "cat": "everyday",
+   "en": "(of a plan or situation) to go wrong, to fail badly",
+   "es": "Salir mal, torcerse, irse al traste",
+   "ex": "The start-up went pear-shaped when the blower tripped during the night shift.",
+   "note": "Forma correcta: pear-shaped, con guion y con -d (adjetivo), no 'pear shape'. Verbo habitual: go (it all went pear-shaped). Sentido literal: con forma de pera (a pear-shaped figure / bottle). Origen incierto; se suele atribuir a la jerga de la RAF. Sinónimos: go wrong, backfire, go south (US), fall apart. Pronunciación: pear /peə/ rima con dare /deə/ y suena igual que pair. Une con el tema: a daredevil stunt that went pear-shaped. Clase 02/12/2026.",
+   "ph": "/ɡəʊ ˌpeə ˈʃeɪpt/"
+  },
+  {
+   "id": "ev79",
+   "term": "lately",
+   "type": "Adverbio",
+   "cat": "everyday",
+   "en": "during the recent period, up to now",
+   "es": "Últimamente",
+   "ex": "The blower has been tripping a lot lately.",
+   "confusionWith": "LATE (tarde) / RECENTLY",
+   "note": "No es el adverbio de 'late': 'He arrived late' (tarde), nunca 'arrived lately'. Tiempo verbal: casi siempre present perfect (continuous): 'I've been very busy lately', 'Have you seen Nino lately?'. Posición: normalmente al final. lately vs recently: recently sirve para un hecho puntual con past simple ('I recently bought a car'); lately no ('I lately bought' ✗). Sinónimos: recently, these days, of late (formal). Clase 02/12/2026.",
+   "ph": "/ˈleɪtli/"
+  },
+  {
+   "id": "ev80",
+   "term": "meticulous",
+   "type": "Adjetivo",
+   "cat": "everyday",
+   "en": "very careful and precise, paying attention to every small detail",
+   "es": "Meticuloso, minucioso",
+   "ex": "Vehicle depollution requires meticulous record-keeping for every car.",
+   "confusionWith": "RECKLESS / DAREDEVIL (lo opuesto)",
+   "note": "Ortografía: me-ti-cu-lous (no 'meticoulous'). Acento en la segunda sílaba: /məˈtɪkjələs/. Colocaciones: meticulous attention to detail, meticulous planning, meticulous records, be meticulous about / in. Adverbio: meticulously (meticulously planned). Sustantivo: meticulousness. Tono positivo; si es excesivo se dice fussy o pedantic (negativos). Sinónimos: thorough, painstaking, scrupulous. Contraste con el tema: a meticulous daredevil plans every stunt. Clase 02/12/2026.",
+   "ph": "/məˈtɪkjələs/"
+  },
+  {
+   "id": "ev81",
+   "term": "thorough",
+   "type": "Adjetivo",
+   "cat": "everyday",
+   "en": "complete and careful, covering every part so nothing is missed",
+   "es": "Exhaustivo, minucioso, a fondo, concienzudo",
+   "ex": "After the incident we carried out a thorough inspection of all the chlorine lines.",
+   "confusionWith": "THROUGH / THOUGH / THOUGHT / THROUGHOUT / TOUGH",
+   "note": "Pronunciación: /ˈθʌrə/ (UK), /ˈθɜːroʊ/ (US); la 'gh' no suena. Familia que confunde: thorough (exhaustivo) · through /θruː/ (a través de) · though /ðəʊ/ (aunque) · thought /θɔːt/ (pensé / pensamiento) · throughout (durante todo) · tough /tʌf/ (duro). thorough vs meticulous: thorough = cobertura completa, no se deja nada; meticulous = precisión extrema en cada detalle. Colocaciones: thorough inspection / investigation / review / cleaning, a thorough understanding of, be thorough in. Adverbio: thoroughly (thoroughly clean, I thoroughly enjoyed it). Sustantivo: thoroughness. Clase 02/12/2026.",
+   "ph": "/ˈθʌrə/"
+  },
+  {
+   "id": "ev82",
+   "term": "to grab",
+   "type": "Verbo",
+   "cat": "everyday",
+   "en": "to take hold of something quickly and roughly; (informal) to get something quickly",
+   "es": "Agarrar, coger (rápido); pillar",
+   "ex": "Take a grab sample at the outlet every two hours.",
+   "note": "Grupo ASIR: grab = rápido, brusco. Informal: grab a coffee, grab a bite. Técnico agua: grab sample (muestra puntual) vs composite sample (muestra compuesta). Técnico ELV/chatarra: grab = pulpo / cuchara de la grúa manipuladora. Pasado: grabbed. Clase 02/12/2026.",
+   "ph": "/ɡræb/"
+  },
+  {
+   "id": "ev83",
+   "term": "to grasp",
+   "type": "Verbo",
+   "cat": "everyday",
+   "en": "to take and hold something firmly; to understand something fully",
+   "es": "Asir, agarrar con firmeza; comprender",
+   "ex": "It took the new operators a week to grasp how the SCADA alarms work.",
+   "note": "Grupo ASIR: grasp = el equivalente más cercano a 'asir' (firme y deliberado). Sentido figurado muy usado: grasp a concept / an idea = captar. Sustantivo: a good grasp of English; within (one's) grasp = al alcance de la mano. grasp an opportunity = aprovechar una oportunidad. Clase 02/12/2026.",
+   "ph": "/ɡrɑːsp/"
+  },
+  {
+   "id": "ev84",
+   "term": "to grip",
+   "type": "Verbo / Sustantivo",
+   "cat": "everyday",
+   "en": "to hold something very tightly and keep holding it",
+   "es": "Agarrar con fuerza, sujetar | agarre",
+   "ex": "Grip the handrail when you go down the digester stairs.",
+   "note": "Grupo ASIR: grip = fuerza y duración. Sustantivo: a firm grip, grip strength, tyre grip (agarre del neumático). Expresiones: Get a grip! (¡cálmate!, ¡contrólate!), lose your grip (perder el control), come to grips with (llegar a dominar). Pasado: gripped. Falso amigo: 'gripado' (motor) es seized, no gripped; ver 'to seize'. Clase 02/12/2026.",
+   "ph": "/ɡrɪp/"
+  },
+  {
+   "id": "ev85",
+   "term": "to seize",
+   "type": "Verbo",
+   "cat": "everyday",
+   "en": "to take hold of something suddenly and with force; to take control of; (police) to confiscate; (engine) to stop moving because parts stick",
+   "es": "Asir de golpe, apoderarse; incautar; griparse (motor)",
+   "ex": "The engine had seized, so we couldn't drive the car onto the depollution ramp.",
+   "note": "Grupo ASIR: seize = repentino y con fuerza. Ortografía: s-e-i-z-e (excepción a 'i before e'). seize the opportunity / the moment = aprovechar la ocasión (carpe diem = seize the day). Técnico: a seized engine / bearing / valve (motor / rodamiento / válvula gripado o agarrotado); seize up. Legal: the police seized the goods (incautar); sustantivo seizure. Clase 02/12/2026.",
+   "ph": "/siːz/"
+  },
+  {
+   "id": "ev86",
+   "term": "to clutch",
+   "type": "Verbo / Sustantivo",
+   "cat": "everyday",
+   "en": "to hold something tightly, often because you are afraid or in pain",
+   "es": "Aferrar, apretar (con miedo o ansiedad) | embrague",
+   "ex": "Remove the clutch and gearbox before baling the car body.",
+   "note": "Grupo ASIR: clutch = apretar con miedo o desesperación: she clutched her bag. Expresión: clutch at straws (agarrarse a un clavo ardiendo). Sustantivo en automoción: clutch = embrague (clutch pedal, clutch plate, clutch fluid). Clase 02/12/2026.",
+   "ph": "/klʌtʃ/"
+  },
+  {
+   "id": "ev87",
+   "term": "to cling (to)",
+   "type": "Verbo irregular",
+   "cat": "everyday",
+   "en": "to hold on tightly to someone or something so as not to fall or lose it; to refuse to give up an idea",
+   "es": "Asirse a, aferrarse a",
+   "ex": "The climber clung to the edge of the sheer cliff.",
+   "note": "Grupo ASIR: 'asirse a' = cling to / hold on to. Irregular: cling – clung – clung. Figurado: cling to hope, cling to old habits. cling film = film transparente (UK; US: plastic wrap). Adjetivo: clingy (pegajoso, dependiente). Une con el tema: daredevils clinging to a sheer drop. Clase 02/12/2026.",
+   "ph": "/klɪŋ/"
+  },
+  {
+   "id": "ev88",
+   "cat": "everyday",
+   "term": "still pending / still outstanding",
+   "type": "Adjetivo (trabajo)",
+   "en": "not yet done, finished or dealt with",
+   "es": "Pendiente, por hacer",
+   "ex": "Five projects are still outstanding, and two of them depend on the SCADA upgrade.",
+   "note": "'Faltan por hacer estos proyectos' → These projects are still pending / still outstanding / still need to be done. No traducir palabra por palabra: 'These projects lack to be done' ✗. outstanding tiene otro sentido: excelente (an outstanding result); el contexto lo aclara. Delante del sustantivo: five pending projects, outstanding invoices (facturas pendientes de pago). Números del uno al diez en letra en un texto (five); en tablas y diapositivas, cifra. Chat 11/12/2026.",
+   "ph": "/stɪl ˈpendɪŋ/ · /aʊtˈstændɪŋ/"
+  },
+  {
+   "id": "ev89",
+   "cat": "everyday",
+   "term": "to have yet to (do something)",
+   "type": "Estructura",
+   "en": "to not have done something so far, although it is expected to happen",
+   "es": "Aún no haber hecho algo (todavía falta)",
+   "ex": "These projects have yet to be completed.",
+   "note": "Más formal que 'haven't been completed yet'. Estructura: have/has yet to + infinitivo (activa: The contractor has yet to submit the report; pasiva: have yet to be completed). Útil para algo empezado pero sin terminar. Chat 11/12/2026.",
+   "ph": "/hæv ˈjet tə/"
+  },
+  {
+   "id": "ev90",
+   "cat": "everyday",
+   "term": "to intend to (do something)",
+   "type": "Verbo",
+   "en": "to have something in your mind as a plan or purpose",
+   "es": "Tener la intención de, pensar (hacer)",
+   "ex": "I intend to complete these five projects by March.",
+   "note": "Siempre intend + to + infinitivo: 'I intend completing' ✗. Por tono: I'm planning to (conversación, lo más natural) · I intend to (neutro) · My intention is to (formal, informes y presentaciones). Con proyectos queda mejor complete o carry out que do. Sustantivo: intention; adjetivo: intended (the intended use). Chat 11/12/2026.",
+   "ph": "/ɪnˈtend tə/"
+  },
+  {
+   "id": "ev91",
+   "cat": "everyday",
+   "term": "to be up to something",
+   "type": "Expresión informal",
+   "en": "to be secretly doing or planning something, usually something bad",
+   "es": "Tramar algo, estar metido en algo",
+   "ex": "You think everyone is up to something.",
+   "confusionWith": "BE UP TO YOU (depende de ti) / UP TO 20 (hasta 20)",
+   "note": "'Para ti todo el mundo es sospechoso de algo' → You think everyone is up to something (lo más idiomático) o In your eyes, everyone's a suspect (irónico). Pregunta típica: What are you up to? = ¿Qué tramas? o simplemente ¿Qué haces? (informal, sin mala intención). Otros sentidos de up to: It's up to you (tú decides); up to 20 bar (hasta 20 bar). Chat 11/12/2026.",
+   "ph": "/bi ˈʌp tə ˌsʌmθɪŋ/"
+  },
+  {
+   "id": "ev92",
+   "cat": "everyday",
+   "term": "suspicious (of) vs suspected (of)",
+   "type": "Adjetivo / Participio",
+   "en": "suspicious of = not trusting someone | suspected of = believed to have done something wrong",
+   "es": "Desconfiado (de) / sospechoso de (haber hecho algo)",
+   "ex": "You're suspicious of everyone, but nobody is suspected of anything.",
+   "confusionWith": "SUSPECT (sustantivo: un sospechoso)",
+   "note": "Trampa: 'Everyone is suspicious' puede entenderse como 'todo el mundo desconfía' o 'todo el mundo resulta sospechoso'. Para evitarlo: You're suspicious of everyone (tú desconfías) · He is suspected of fraud (se sospecha que él cometió fraude) · a suspicious leak (una fuga que levanta sospechas). Sustantivo: a suspect /ˈsʌspekt/; verbo: to suspect /səˈspekt/. Chat 11/12/2026.",
+   "ph": "/səˈspɪʃəs/ · /səˈspektɪd/"
+  },
+  {
+   "id": "ev93",
+   "cat": "everyday",
+   "term": "Give me a call when you're free",
+   "type": "Frase útil",
+   "en": "please phone me when you have time",
+   "es": "Llámame cuando estés disponible",
+   "ex": "Give me a call when you're free; it's about the pump tender.",
+   "note": "Por tono: Give me a call when you're free (cercano) · Call me when you get a chance (sin prisa) · Please call me when you're available (formal). Regla: tras when / as soon as / before con sentido futuro va presente, no will: 'when you will be available' ✗. Chat 11/12/2026.",
+   "ph": "/ˌɡɪv mi ə ˈkɔːl wen jə ˈfriː/"
+  },
+  {
+   "id": "ev94",
+   "cat": "everyday",
+   "term": "headcount",
+   "type": "Sustantivo (RR. HH.)",
+   "en": "the number of people employed by a company or department",
+   "es": "Plantilla, número de empleados",
+   "ex": "I assume you are assessing headcount and the new structure for next year.",
+   "note": "Mejor que 'the number of people' en contexto de empresa. Colocaciones: headcount reduction, headcount freeze (congelación de plantilla), increase headcount, headcount plan / budget. También: el recuento de personas en un sitio (do a headcount at the muster point, recuento en el punto de reunión de emergencia). Una palabra. Chat 11/12/2026.",
+   "ph": "/ˈhedkaʊnt/"
+  },
+  {
+   "id": "ev95",
+   "cat": "everyday",
+   "term": "to flag (an issue)",
+   "type": "Verbo (trabajo)",
+   "en": "to draw attention to a problem so that people deal with it",
+   "es": "Señalar, avisar de, poner sobre la mesa (un problema)",
+   "ex": "I would like to flag some important issues in my Directorate.",
+   "note": "Muy usado en correos y reuniones: flag an issue / a risk / a concern, flag something up (UK), flag something to someone (avisar a alguien). Más natural que 'highlight some situations'. issue es más preciso que situation para un problema concreto. Pasado: flagged. Sustantivo: a red flag (señal de alarma). Chat 11/12/2026.",
+   "ph": "/flæɡ/"
+  },
+  {
+   "id": "ev96",
+   "cat": "everyday",
+   "term": "to assume vs to suppose",
+   "type": "Verbo",
+   "en": "assume = to accept something as true without proof | suppose = to think something is probably true",
+   "es": "Dar por hecho, suponer / suponer, imaginar",
+   "ex": "I assume you have already seen the budget.",
+   "note": "Para abrir un correo de trabajo, 'I assume (that)...' suena más directo y profesional que 'I suppose that...'. suppose tiene usos propios: I suppose so (supongo que sí), be supposed to (deber, se supone que: The valve is supposed to close automatically). assume también = asumir un cargo o responsabilidad (assume responsibility). Sustantivo: assumption (hipótesis de cálculo). Chat 11/12/2026.",
+   "ph": "/əˈsjuːm/ · /səˈpəʊz/"
+  },
+  {
+   "id": "ev97",
+   "cat": "everyday",
+   "term": "to strengthen (a team)",
+   "type": "Verbo",
+   "en": "to make something stronger or more effective",
+   "es": "Reforzar, fortalecer",
+   "ex": "The best option is to transfer these systems to the SCADA department and strengthen its team.",
+   "confusionWith": "REINFORCE (reforzar algo físico o una idea)",
+   "note": "Con equipos y personas se dice strengthen the team, no 'reinforce the people'. reinforce va mejor con estructuras y argumentos: reinforced concrete (hormigón armado), reinforce a message. Ortografía: strength + en. Chat 11/12/2026.",
+   "ph": "/ˈstreŋθn/"
+  },
+  {
+   "id": "ev98",
+   "cat": "everyday",
+   "term": "to approach / deal with (a problem)",
+   "type": "Verbo",
+   "en": "to start dealing with a problem in a particular way",
+   "es": "Abordar, afrontar, gestionar",
+   "ex": "In my opinion, the best way to approach this is to transfer the units to the SCADA department.",
+   "note": "'How we can face it' → how we can deal with it. face un problema existe (we face serious problems = nos enfrentamos a), pero para la forma de resolverlo se usa approach / deal with / handle / tackle. Para arreglar una situación: How are we going to sort this out? (no 'make up'; ver sort out). Sustantivo: approach (enfoque). Chats 10-11/12/2026.",
+   "ph": "/əˈprəʊtʃ/ · /ˈdiːl wɪð/"
+  },
+  {
+   "id": "ev99",
+   "cat": "everyday",
+   "term": "surgical guide",
+   "type": "Sustantivo (odontología)",
+   "en": "a 3D-printed template used during implant surgery to place the implant in the planned position",
+   "es": "Férula quirúrgica, guía quirúrgica",
+   "ex": "Before the implant surgery, I want a surgical guide based on a CBCT scan to be available.",
+   "note": "También surgical template; antiguo: surgical stent. Tipos: tooth-supported / mucosa-supported / bone-supported. guided implant surgery = cirugía guiada; guide sleeve = casquillo de la guía. Se diseña con un CBCT scan (TAC dental 3D). Cirugía maxilofacial: surgical splint. Férula de descarga (bruxismo): occlusal splint o night guard. Chat 10/12/2026.",
+   "ph": "/ˈsɜːdʒɪkl ɡaɪd/"
+  },
+  {
+   "id": "ev100",
+   "cat": "everyday",
+   "term": "temporary / provisional crown",
+   "type": "Sustantivo (odontología)",
+   "en": "a crown fitted for a short time before the final (permanent) crown is placed",
+   "es": "Corona provisional, diente provisional",
+   "ex": "We want a temporary crown to be placed before the final crown, so we can check the fit, the bite and the appearance.",
+   "note": "final crown = corona definitiva; to place a crown = colocar una corona. Qué se comprueba: the fit (ajuste), the bite (mordida), the appearance (estética). immediate loading = carga inmediata del implante. Alternativas que no cargan el implante: flipper (diente provisional removible), Essix retainer. Chat 10/12/2026.",
+   "ph": "/ˈtemprəri kraʊn/ · /prəˈvɪʒənl kraʊn/"
+  },
+  {
+   "id": "ev101",
+   "cat": "everyday",
+   "term": "every means at our disposal",
+   "type": "Expresión formal",
+   "en": "all the resources and methods that are available to us",
+   "es": "Todos los medios a nuestro alcance",
+   "ex": "I would like every means at our disposal to be used, as this is an exceptional situation.",
+   "note": "means es igual en singular y plural (a means of transport, every means). Variante: every means available. Relacionado: at your disposal (a su disposición). Chat 10/12/2026.",
+   "ph": "/ˈevri miːnz ət ˌaʊə dɪˈspəʊzl/"
+  },
+  {
+   "id": "ev102",
+   "cat": "everyday",
+   "term": "to drag on",
+   "type": "Phrasal verb",
+   "en": "to continue for longer than necessary or wanted",
+   "es": "Alargarse, eternizarse",
+   "ex": "The process has dragged on for a long time, with everything that entails.",
+   "note": "Sin objeto: the meeting dragged on, the tender dragged on for months. Pasado: dragged. Expresión unida: with everything that entails / with all that this entails = con todo lo que eso supone. Chat 10/12/2026.",
+   "ph": "/dræɡ ɒn/"
+  },
+  {
+   "id": "ev103",
+   "cat": "everyday",
+   "term": "the implant failed",
+   "type": "Verbo (uso técnico)",
+   "en": "the treatment did not work (the implant did not integrate with the bone)",
+   "es": "El implante fracasó, no integró",
+   "ex": "This will be the third attempt, as the previous two implants failed.",
+   "note": "Con implantes, proyectos, equipos o pruebas se dice failed, no 'went wrong'. Colocaciones: a failed attempt, a failed pump, the sample failed the test. Relacionado: third attempt (tercer intento), several procedures (varias intervenciones). Chat 10/12/2026.",
+   "ph": "/ði ˈɪmplɑːnt feɪld/"
+  },
+  {
+   "id": "ev104",
+   "cat": "everyday",
+   "term": "clinical judgement",
+   "type": "Sustantivo (formal)",
+   "en": "the decision a doctor or dentist makes based on their professional experience",
+   "es": "Criterio clínico",
+   "ex": "I understand the temporary crown may need to wait until the implant has healed, depending on your clinical judgement.",
+   "note": "Ortografía: judgement (UK) / judgment (US y textos legales). Generalizable: professional / engineering judgement (criterio técnico). Chat 10/12/2026.",
+   "ph": "/ˈklɪnɪkl ˈdʒʌdʒmənt/"
+  },
+  {
    "id": "gr04",
    "term": "SINCE vs FOR",
    "type": "Grammar Rule",
@@ -3591,7 +4111,7 @@
    "es": "Muchos sustantivos técnicos son incontables en inglés: sin plural en -s ni 'a/an'; se usa 'a piece of', 'an item of', 'some' o una unidad",
    "ex": "The contractor delivered the equipment on Monday, but we still need more information about sludge disposal.",
    "rule": "✓ equipment, information, advice, sludge, waste, feedback, research | ✓ two items of equipment, 30 tonnes of sludge | ✗ NOT 'equipments', 'informations', 'an advice'",
-   "note": "'Data' takes either singular or plural verb in technical English: 'the data is/are'.",
+   "note": "'Data' takes either singular or plural verb in technical English: 'the data is/are'. Chat 11/12/2026: equip es verbo (equipar), nunca sustantivo: 'the equips' ✗ → the equipment / the units / pieces of equipment. Pasiva con participio: must be maintained (no 'must be maintain').",
    "ph": "/ʌnˈkaʊntəbl naʊnz/"
   },
   {
@@ -4553,7 +5073,7 @@
    "ph": "/teɪk θruː/",
    "sep": "S",
    "f": 1,
-   "note": "Muy útil en reuniones: I'll take you through the figures."
+   "note": "Muy útil en reuniones: I'll take you through the figures. Chat 11/12/2026: la persona va en medio (take you / the team through). Sinónimo muy común: walk someone through. Apertura de presentación: I'd like to take you through the main results of 2026."
   },
   {
    "id": "t9_take20",
@@ -5077,7 +5597,8 @@
    "cz": "Overtime won't make [up for] the lost production.",
    "ph": "/meɪk ʌp fɔː/",
    "sep": "I",
-   "f": 1
+   "f": 1,
+   "note": "Chat 11/12/2026: inseparable (make up for it, no 'make it up for'). Formal: compensate for / offset (The savings offset the higher chemical costs)."
   },
   {
    "id": "t9_make08",
@@ -5333,7 +5854,8 @@
    "ph": "/lʊk ˈɪntuː/",
    "sep": "I",
    "f": 1,
-   "adj": "El TikTok repite look into it como entrada aparte; es la misma y aquí va unificada."
+   "adj": "El TikTok repite look into it como entrada aparte; es la misma y aquí va unificada.",
+   "note": "Chat 11/12/2026: también para atender una queja o petición: I will look into it and get back to you. En informe formal: investigate / examine. No confundir con look at (mirar) ni look for (buscar)."
   },
   {
    "id": "t9_look03",
@@ -6003,7 +6525,7 @@
    "ph": "/kʌm əˈkrɒs/",
    "sep": "I",
    "f": 1,
-   "note": "He comes across as arrogant = da la impresión de ser arrogante."
+   "note": "He comes across as arrogant = da la impresión de ser arrogante. Chat 11/12/2026: tres usos. (1) encontrar por casualidad: I came across an old pump report. (2) come across as + adj/sust = dar la impresión: He comes across as very confident. (3) un mensaje que se entiende: Your main point came across clearly. No confundir con come up with (idear)."
   },
   {
    "id": "t9_come02",
@@ -7318,6 +7840,11 @@
   }
  ],
  "changelog": [
+  {
+   "version": "2026.12.11",
+   "date": "2026-12-11",
+   "notes": "+46 términos: clase 02/12/2026 «Dare & daredevils» (28 fichas: dare, sheer/shear, thorough, grab/grasp/grip/seize/clutch/cling…, ids ev60–ev87) y chats del 10–11/12/2026 (18 fichas: still outstanding, have yet to, intend to, headcount, flag, surgical guide, temporary crown, drag on, sort out…). Notas ampliadas en come across, look into, take through, make up for (9 verbos) y en equipment y otherwise. Total 406 + 204 (9 verbos), todos con IPA."
+  },
   {
    "version": "2026.12.10",
    "date": "2026-12-10",
