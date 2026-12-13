@@ -1,7 +1,7 @@
 {
- "version": "2026.12.11",
- "updated": "2026-12-11",
- "notes": "+46 términos: clase 02/12/2026 «Dare & daredevils» (28 fichas: dare, sheer/shear, thorough, grab/grasp/grip/seize/clutch/cling…, ids ev60–ev87) y chats del 10–11/12/2026 (18 fichas: still outstanding, have yet to, intend to, headcount, flag, surgical guide, temporary crown, drag on, sort out…). Notas ampliadas en come across, look into, take through, make up for (9 verbos) y en equipment y otherwise. Total 406 + 204 (9 verbos), todos con IPA.",
+ "version": "2026.12.13",
+ "updated": "2026-12-13",
+ "notes": "+18 términos: gramática (had better, would rather, despite/although, question tags), comunicación (handover, chase up, out of office), documentación (snag list, permit to work, lockout/tagout), reuniones (apologies, minute-taker, run over), VFU (end-of-life tyres, fuel draining) y aguas (dissolved oxygen, blower, CSO). Total 424 + 204 (9 verbos) + 60 (pronunciación).",
  "CATS": {
   "general": {
    "label": "General English",
@@ -4654,6 +4654,196 @@
    "es": "Desarenador — depósito que reduce la velocidad del agua para que sedimenten arenas y gravas antes del tratamiento biológico",
    "ex": "Sand from the grit chamber is washed and sent to landfill.",
    "ph": "/ˈɡrɪt ˌtʃeɪmbə/"
+  },
+  {
+   "id": "gr17",
+   "term": "HAD BETTER",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "'Had better' + infinitive without 'to' gives strong advice or a warning about a specific situation; the contraction 'd better' is very common",
+   "es": "'Had better' + infinitivo sin 'to': consejo firme o advertencia para una situación concreta; muy frecuente contraído ('d better)",
+   "ex": "We'd better check the chlorine dosing before the inspector arrives.",
+   "rule": "✓ we'd better check | ✓ you'd better not start the pump | ✗ NOT 'we'd better to check' · ✗ NOT 'we had better checked'",
+   "confusionWith": "SHOULD (consejo general, más suave)",
+   "ph": "/hæd ˈbetə/"
+  },
+  {
+   "id": "gr18",
+   "term": "WOULD RATHER",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Expresses preference: 'would rather' + infinitive without 'to' for yourself; 'would rather' + subject + past simple for what you want someone else to do",
+   "es": "Expresa preferencia: 'would rather' + infinitivo sin 'to' para uno mismo; 'would rather' + sujeto + pasado para lo que quieres que haga otro",
+   "ex": "I'd rather replace the pump than repair it again, and I'd rather you sent me the quote today.",
+   "rule": "✓ I'd rather wait | ✓ I'd rather you called me | ✓ rather X than Y | ✗ NOT 'I'd rather to wait'",
+   "confusionWith": "PREFER (prefer + -ing / to + infinitivo)",
+   "ph": "/wʊd ˈrɑːðə/"
+  },
+  {
+   "id": "gr19",
+   "term": "DESPITE / IN SPITE OF vs ALTHOUGH",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "'Despite' and 'in spite of' are followed by a noun or an -ing form; 'although' is followed by a full clause with subject and verb",
+   "es": "'Despite' e 'in spite of' van seguidos de sustantivo o -ing; 'although' va seguido de una oración completa con sujeto y verbo",
+   "ex": "Despite the heavy rain, the plant met its discharge limits. / Although it rained heavily, the plant met its discharge limits.",
+   "rule": "✓ despite the rain · despite raining | ✓ although it rained | ✗ NOT 'despite it rained' · ✗ NOT 'despite of'",
+   "confusionWith": "HOWEVER (une dos frases: …. However, …)",
+   "ph": "/dɪˈspaɪt/ · /ɔːlˈðəʊ/"
+  },
+  {
+   "id": "gr20",
+   "term": "Question tags",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Short questions at the end of a sentence to check information or invite agreement: positive sentence → negative tag, negative sentence → positive tag, using the same auxiliary",
+   "es": "Coletillas interrogativas al final de la frase para confirmar o buscar acuerdo: frase afirmativa → coletilla negativa y viceversa, con el mismo auxiliar",
+   "ex": "You haven't sent the invoice yet, have you? The new blower is more efficient, isn't it?",
+   "rule": "✓ It works, doesn't it? | ✓ You can't come, can you? | ✓ I'm late, aren't I? | ✗ NOT 'isn't it?' para todo",
+   "confusionWith": "RIGHT? (coloquial, no cambia con el verbo)",
+   "ph": "/ˈkwestʃən tæɡz/"
+  },
+  {
+   "id": "c18",
+   "term": "Handover",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "the transfer of responsibility and information from one person, shift or contractor to another",
+   "es": "Traspaso / relevo — entrega de responsabilidad e información entre personas, turnos o contratistas",
+   "ex": "The shift handover takes ten minutes: open alarms, pending jobs and the latest lab results.",
+   "ph": "/ˈhændəʊvə/"
+  },
+  {
+   "id": "c19",
+   "term": "Chase up (someone / something)",
+   "type": "Phrasal Verb",
+   "cat": "communication",
+   "en": "to contact someone again to remind them to do something they promised",
+   "es": "Reclamar, recordar a alguien algo pendiente; perseguir (un pedido, una respuesta)",
+   "ex": "Can you chase up the supplier about the membrane delivery?",
+   "note": "Separable: chase the supplier up / chase them up. Sustantivo informal: a chaser (un recordatorio).",
+   "ph": "/tʃeɪs ʌp/"
+  },
+  {
+   "id": "c20",
+   "term": "Out of office (OOO)",
+   "type": "Expresión",
+   "cat": "communication",
+   "en": "automatic email reply saying that someone is away and when they will be back",
+   "es": "Respuesta automática de ausencia; fuera de la oficina",
+   "ex": "I'll set my out-of-office until the 7th and give the plant manager's number for urgent issues.",
+   "ph": "/ˌaʊt əv ˈɒfɪs/"
+  },
+  {
+   "id": "d18",
+   "term": "Snag list (US: punch list)",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "list of minor defects or unfinished items that the contractor must fix before handover",
+   "es": "Lista de remates / repasos — defectos menores o trabajos pendientes que el contratista debe resolver antes de la entrega",
+   "ex": "The contractor must close every item on the snag list before we accept the pumping station.",
+   "ph": "/ˈsnæɡ lɪst/ · US /ˈpʌntʃ lɪst/"
+  },
+  {
+   "id": "d19",
+   "term": "Permit to work (PTW)",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "written authorisation that sets out the hazards, precautions and people involved before a high-risk job starts",
+   "es": "Permiso de trabajo — autorización escrita con riesgos, precauciones y responsables antes de un trabajo de alto riesgo",
+   "ex": "Hot work near the digester requires a signed permit to work.",
+   "ph": "/ˌpɜːmɪt tə ˈwɜːk/"
+  },
+  {
+   "id": "d20",
+   "term": "Lockout/tagout (LOTO)",
+   "type": "Procedimiento",
+   "cat": "documentation",
+   "en": "procedure to isolate energy sources and lock and label them so that equipment cannot start during maintenance",
+   "es": "Consignación (bloqueo y etiquetado) — aislar las fuentes de energía y bloquearlas y señalizarlas para que el equipo no arranque durante el mantenimiento",
+   "ex": "Apply lockout/tagout to the screw press before you clear the blockage.",
+   "ph": "/ˈlɒkaʊt ˈtæɡaʊt/"
+  },
+  {
+   "id": "m18",
+   "term": "Apologies (for absence)",
+   "type": "Sustantivo",
+   "cat": "meetings",
+   "en": "formal notice, recorded in the minutes, that someone cannot attend a meeting",
+   "es": "Excusas de asistencia — aviso formal, que consta en el acta, de que alguien no puede asistir",
+   "ex": "Apologies: Ana is on site and Luis is on leave.",
+   "ph": "/əˈpɒlədʒiz/"
+  },
+  {
+   "id": "m19",
+   "term": "Minute-taker",
+   "type": "Sustantivo",
+   "cat": "meetings",
+   "en": "the person who writes the minutes of a meeting",
+   "es": "Secretario/a de actas — quien redacta el acta de la reunión",
+   "ex": "Who's the minute-taker today? Please send the action items by Friday.",
+   "ph": "/ˈmɪnɪt ˌteɪkə/"
+  },
+  {
+   "id": "m20",
+   "term": "Run over (time)",
+   "type": "Phrasal Verb",
+   "cat": "meetings",
+   "en": "to continue for longer than the planned time",
+   "es": "Pasarse de la hora prevista, alargarse",
+   "ex": "Sorry, we're running over: let's deal with the last item by email.",
+   "note": "Sin objeto: the meeting ran over. Ojo: run someone over = atropellar.",
+   "ph": "/rʌn ˈəʊvə/"
+  },
+  {
+   "id": "s23",
+   "term": "End-of-life tyres (ELT)",
+   "type": "Residuo",
+   "cat": "scrapping",
+   "en": "tyres that can no longer be used on vehicles; they are removed and stored separately for an authorised waste manager",
+   "es": "Neumáticos fuera de uso (NFU) — se retiran y almacenan aparte para un gestor autorizado",
+   "ex": "End-of-life tyres are stacked under cover until the authorised collector picks them up.",
+   "ph": "/ˌend əv ˈlaɪf ˈtaɪəz/"
+  },
+  {
+   "id": "s24",
+   "term": "Fuel draining",
+   "type": "Operación",
+   "cat": "scrapping",
+   "en": "removal of the remaining petrol or diesel from the tank during ELV depollution",
+   "es": "Extracción de combustible — vaciado de la gasolina o el gasóleo que queda en el depósito durante la descontaminación del VFU",
+   "ex": "Fuel draining is done into a sealed, earthed container before the tank is removed.",
+   "ph": "/ˈfjuːəl ˌdreɪnɪŋ/"
+  },
+  {
+   "id": "w31",
+   "term": "Dissolved oxygen (DO)",
+   "type": "Parámetro",
+   "cat": "water",
+   "en": "amount of oxygen dissolved in water, measured in mg/L; key control parameter in aeration tanks",
+   "es": "Oxígeno disuelto (OD) — oxígeno disuelto en el agua, en mg/L; parámetro clave de control en los reactores biológicos",
+   "ex": "We keep dissolved oxygen around 2 mg/L in the aerobic zone to save energy without losing nitrification.",
+   "ph": "/dɪˌzɒlvd ˈɒksɪdʒən/"
+  },
+  {
+   "id": "w32",
+   "term": "Blower",
+   "type": "Equipo",
+   "cat": "water",
+   "en": "machine that supplies air to the diffusers of an aeration tank; usually the largest energy consumer in a WWTP",
+   "es": "Soplante — suministra aire a los difusores del reactor biológico; suele ser el mayor consumidor de energía de la EDAR",
+   "ex": "Replacing the old blowers with variable-speed units cut the plant's electricity bill noticeably.",
+   "ph": "/ˈbləʊə/"
+  },
+  {
+   "id": "w33",
+   "term": "Combined sewer overflow (CSO)",
+   "type": "Infraestructura",
+   "cat": "water",
+   "en": "discharge of mixed rainwater and wastewater from a combined sewer to a river or the sea when the system is overloaded during heavy rain",
+   "es": "Alivio de red unitaria (DSU) — vertido de agua residual mezclada con pluvial a un cauce o al mar cuando la red se satura con lluvias intensas",
+   "ex": "Heavy rain caused a combined sewer overflow into the river last night.",
+   "ph": "/kəmˌbaɪnd ˈsuːə ˈəʊvəfləʊ/"
   }
  ],
  "PV9_META": {
@@ -7840,6 +8030,11 @@
   }
  ],
  "changelog": [
+  {
+   "version": "2026.12.13",
+   "date": "2026-12-13",
+   "notes": "+18 términos: gramática (had better, would rather, despite/although, question tags), comunicación (handover, chase up, out of office), documentación (snag list, permit to work, lockout/tagout), reuniones (apologies, minute-taker, run over), VFU (end-of-life tyres, fuel draining) y aguas (dissolved oxygen, blower, CSO). Total 424 + 204 (9 verbos) + 60 (pronunciación)."
+  },
   {
    "version": "2026.12.11",
    "date": "2026-12-11",
