@@ -19,7 +19,35 @@
     "come across",
     "make up for"
    ],
-   "threadId": "1a25f9958afe9794"
+   "threadId": "1a25f9958afe9794",
+   "respuesta": {
+    "fecha": "2026-12-14",
+    "frases": 6,
+    "correctas_phrasal": 4,
+    "fallos": [
+     "get across: colocación (get X across to Y)",
+     "make up en lugar de come across as"
+    ]
+   }
+  },
+  {
+   "semana": "2026-12-14",
+   "enviado": "2026-12-14",
+   "ids": [
+    "pv_out08",
+    "t9_go02",
+    "t9_turn06",
+    "t9_put08",
+    "t9_give05"
+   ],
+   "terms": [
+    "sort out",
+    "go ahead",
+    "turn out",
+    "put forward",
+    "give off"
+   ],
+   "threadId": "1a2734bbfe4ddb21"
   }
  ]
 }
