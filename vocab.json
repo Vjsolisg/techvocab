@@ -1,7 +1,7 @@
 {
- "version": "2026.12.13",
- "updated": "2026-12-13",
- "notes": "+18 términos: gramática (had better, would rather, despite/although, question tags), comunicación (handover, chase up, out of office), documentación (snag list, permit to work, lockout/tagout), reuniones (apologies, minute-taker, run over), VFU (end-of-life tyres, fuel draining) y aguas (dissolved oxygen, blower, CSO). Total 424 + 204 (9 verbos) + 60 (pronunciación).",
+ "version": "2026.12.16",
+ "updated": "2026-12-16",
+ "notes": "+20 términos del chat 16/12/2026 (lecturer, grant, soar, historic/historical, pothole, dine, coat/coast/cost, Navidad, odd/weird/quirky, finish+prep, modales, it takes…) y notas ampliadas en umpteen, go on, give off.",
  "CATS": {
   "general": {
    "label": "General English",
@@ -829,7 +829,8 @@
    "en": "to continue or to happen over a period of time",
    "es": "Continuar o suceder durante un período de tiempo",
    "ex": "The discharge violation went on for three days before it was detected by the SCADA.",
-   "ph": "/ɡəʊ ɒn/"
+   "ph": "/ɡəʊ ɒn/",
+   "note": "go on + -ing = continuar haciendo; go on to + inf = pasar a hacer lo siguiente. Chat 16/12/2026."
   },
   {
    "id": "pv_on03",
@@ -2192,7 +2193,7 @@
    "es": "Muchísimas (veces) — número indefinido muy grande; expresa frustración por repetición",
    "ex": "I've updated the ELV compliance report umpteen times this month and the figures keep changing.",
    "register": "informal",
-   "note": "Related form: 'umpteenth' → 'For the umpteenth time, please check the valve settings.'",
+   "note": "Related form: 'umpteenth' → 'For the umpteenth time, please check the valve settings.' Acento en la 2ª sílaba: /ʌmpˈtiːn/; umpteenth = enésimo. Chat 16/12/2026.",
    "ph": "/ˌʌmpˈtiːn/"
   },
   {
@@ -4844,6 +4845,233 @@
    "es": "Alivio de red unitaria (DSU) — vertido de agua residual mezclada con pluvial a un cauce o al mar cuando la red se satura con lluvias intensas",
    "ex": "Heavy rain caused a combined sewer overflow into the river last night.",
    "ph": "/kəmˌbaɪnd ˈsuːə ˈəʊvəfləʊ/"
+  },
+  {
+   "id": "voc14",
+   "term": "Lecturer / Professor",
+   "type": "Sustantivo",
+   "cat": "vocabulary",
+   "en": "A teacher at a university. UK: lecturer = ordinary university teacher; professor = senior chair holder. US: 'professor' covers all university teachers.",
+   "es": "Profesor de universidad. UK: lecturer = docente universitario; professor = catedrático. EE. UU.: professor se usa para todos.",
+   "ex": "My lecturer in chemistry gave a lecture every Monday.",
+   "note": "Mejor 'a professor of chemistry' que 'chemist professor'. Chemist = persona (químico); chemistry = la materia. 'Give a lecture' (no 'give lecture'). Academic = adjetivo o persona del mundo universitario. Chat 16/12/2026.",
+   "confusionWith": "teacher (colegio) · chemist (persona) vs chemistry (materia)",
+   "ph": "/ˈlektʃərə/ · /prəˈfesə/"
+  },
+  {
+   "id": "voc15",
+   "term": "Grant",
+   "type": "Sustantivo / Verbo",
+   "cat": "vocabulary",
+   "en": "Noun: money given for a project. Verb: to formally give or allow something.",
+   "es": "Sustantivo: subvención. Verbo: conceder, otorgar.",
+   "ex": "The council granted us permission to extend the plant. / We applied for an EU grant.",
+   "note": "Ortografía: grant (no 'garnt'). 'Grant permission' = conceder permiso; permission es incontable (a permit / a licence sí son contables). 'Take for granted' = dar por hecho. 'Granted, …' = Es cierto que… Chat 16/12/2026.",
+   "ph": "/ɡrɑːnt/"
+  },
+  {
+   "id": "voc16",
+   "term": "Soar",
+   "type": "Verbo",
+   "cat": "vocabulary",
+   "en": "To rise very quickly to a high level (prices, temperatures, numbers)",
+   "es": "Dispararse, subir en picado hacia arriba",
+   "ex": "Energy prices soared to record levels in winter.",
+   "note": "Pasado 'soared' /sɔːd/ suena igual que 'sword'. Se usa con soar to (nivel final), by (cantidad) y from … to. Más suave que 'skyrocket'. Chat 16/12/2026.",
+   "ph": "/sɔː/"
+  },
+  {
+   "id": "voc17",
+   "term": "Historic vs Historical",
+   "type": "Adjetivos",
+   "cat": "vocabulary",
+   "en": "Historic = important in history; historical = related to the past",
+   "es": "Historic = histórico, que marca época; historical = histórico, del pasado",
+   "ex": "It was a historic decision. / We reviewed the historical data of the plant.",
+   "note": "Ortografía: historical (no 'historicall'). Historical data = datos históricos (series pasadas). Chat 16/12/2026.",
+   "confusionWith": "historic ≠ historical",
+   "ph": "/hɪˈstɒrɪk/ · /hɪˈstɒrɪkl/"
+  },
+  {
+   "id": "ev105",
+   "term": "Pothole / Speed bump",
+   "type": "Sustantivo",
+   "cat": "everyday",
+   "en": "Pothole: a hole in a road surface. Speed bump: a raised strip that slows traffic.",
+   "es": "Bache / Badén o resalto reductor de velocidad",
+   "ex": "The truck hit a pothole and damaged a tyre.",
+   "note": "Ortografía: pothole (no 'pothele'). Bumpy road = carretera con baches. Hit a pothole = caer en un bache. Chat 16/12/2026.",
+   "ph": "/ˈpɒthəʊl/ · /spiːd bʌmp/"
+  },
+  {
+   "id": "ev106",
+   "term": "Up and down the street",
+   "type": "Expresión",
+   "cat": "everyday",
+   "en": "In both directions along a street, back and forth",
+   "es": "Calle arriba y calle abajo; de un lado a otro de la calle",
+   "ex": "I walked up and down the street looking for the garage.",
+   "note": "Frase fija con 'up and down' en este orden. Chat 16/12/2026.",
+   "ph": "/ʌp ənd daʊn ðə striːt/"
+  },
+  {
+   "id": "ev107",
+   "term": "Promenade",
+   "type": "Sustantivo",
+   "cat": "everyday",
+   "en": "A wide path for walking beside the sea or a river",
+   "es": "Paseo marítimo",
+   "ex": "We walked along the promenade at sunset.",
+   "note": "Ortografía: along (no 'allong'). Walk along the promenade. Chat 16/12/2026.",
+   "ph": "/ˌprɒməˈnɑːd/"
+  },
+  {
+   "id": "ev108",
+   "term": "Dine",
+   "type": "Verbo formal",
+   "cat": "everyday",
+   "en": "To have dinner, usually in a formal or pleasant setting",
+   "es": "Cenar (registro formal)",
+   "ex": "We dined at a small restaurant by the river.",
+   "note": "Dine out = cenar fuera; dine in = cenar en casa; dine with = cenar con; dine on = cenar algo; wine and dine = agasajar. En lenguaje normal: have dinner. Chat 16/12/2026.",
+   "ph": "/daɪn/"
+  },
+  {
+   "id": "ev109",
+   "term": "Coat",
+   "type": "Sustantivo / Verbo",
+   "cat": "everyday",
+   "en": "A long outer garment; also a layer of paint or covering",
+   "es": "Abrigo; capa de pintura; pelaje",
+   "ex": "The pipe needs a second coat of epoxy paint.",
+   "note": "Coating = recubrimiento. Primer coat = imprimación. Lab coat = bata de laboratorio. Coat/coast/cost: ver ficha ev110. Chat 16/12/2026.",
+   "ph": "/kəʊt/"
+  },
+  {
+   "id": "ev110",
+   "term": "Coast / Coat / Cost",
+   "type": "Trío de confusión",
+   "cat": "everyday",
+   "en": "Coast = land next to the sea; coat = outer garment; cost = price",
+   "es": "Costa / abrigo / coste",
+   "ex": "The plant is on the coast. Take a coat. What is the cost?",
+   "note": "Coast y coat riman (/kəʊ/); cost tiene /ɒ/. Distinguir la -s- final. Chat 16/12/2026.",
+   "confusionWith": "coat ≠ coast ≠ cost",
+   "ph": "/kəʊst/ · /kəʊt/ · /kɒst/"
+  },
+  {
+   "id": "ev111",
+   "term": "Christmas Eve / Christmas Day / New Year's Eve",
+   "type": "Fechas",
+   "cat": "everyday",
+   "en": "24 Dec / 25 Dec / 31 Dec",
+   "es": "Nochebuena / Navidad (25 dic) / Nochevieja",
+   "ex": "We open presents on Christmas Day and have dinner on Christmas Eve.",
+   "note": "On Christmas Day; at Christmas (periodo). New Year's Day = 1 enero. Boxing Day = 26 dic (UK). Orthodox Christmas = 7 enero (Georgia). Chat 16/12/2026.",
+   "ph": "/ˈkrɪsməs iːv/ · /ˈkrɪsməs deɪ/ · /njuː jɪəz iːv/"
+  },
+  {
+   "id": "ev112",
+   "term": "Odd / Weird / Weirdo / Quirky",
+   "type": "Adjetivos",
+   "cat": "everyday",
+   "en": "Odd = unusual; weird = very strange; weirdo = strange person (rude); quirky = pleasantly unusual",
+   "es": "Raro / muy raro / bicho raro (despectivo) / peculiar con encanto",
+   "ex": "There was an odd smell in the pump room. She is quirky but brilliant.",
+   "note": "Ortografía: odd (no 'od'). Weirdo es insulto suave; quirky es positivo. Ver strange en ev54. Chat 16/12/2026.",
+   "confusionWith": "strange (ev54)",
+   "ph": "/ɒd/ · /wɪəd/ · /ˈwɪədəʊ/ · /ˈkwɜːki/"
+  },
+  {
+   "id": "ev113",
+   "term": "Give me a moment",
+   "type": "Fórmula",
+   "cat": "everyday",
+   "en": "Polite request for a short wait",
+   "es": "Dame un momento",
+   "ex": "Give me a moment, I need to check the readings.",
+   "note": "Alternativas: just a moment, hold on a sec, bear with me. Chat 16/12/2026.",
+   "ph": "/ɡɪv miː ə ˈməʊmənt/"
+  },
+  {
+   "id": "ev114",
+   "term": "Crowd",
+   "type": "Sustantivo",
+   "cat": "everyday",
+   "en": "A large number of people together",
+   "es": "Multitud, gentío",
+   "ex": "A big crowd gathered at the market.",
+   "note": "Stand out from the crowd = destacar entre los demás. Chat 16/12/2026.",
+   "ph": "/kraʊd/"
+  },
+  {
+   "id": "ev115",
+   "term": "Sleigh",
+   "type": "Sustantivo",
+   "cat": "everyday",
+   "en": "A vehicle on runners pulled over snow",
+   "es": "Trineo",
+   "ex": "Santa travels in a sleigh.",
+   "note": "Suena igual que 'slay' /sleɪ/ (gh muda). Chat 16/12/2026.",
+   "ph": "/sleɪ/"
+  },
+  {
+   "id": "ev116",
+   "term": "Glow",
+   "type": "Verbo / Sustantivo",
+   "cat": "everyday",
+   "en": "To give out a soft steady light; the light itself",
+   "es": "Brillar suavemente; resplandor",
+   "ex": "The lights glow at night.",
+   "note": "Glow plug = bujía de precalentamiento (motores diésel; útil en VFU). Chat 16/12/2026.",
+   "ph": "/ɡləʊ/"
+  },
+  {
+   "id": "ev117",
+   "term": "Tired vs Tiring",
+   "type": "Adjetivos",
+   "cat": "everyday",
+   "en": "Tired = feeling the effect; tiring = causing it",
+   "es": "Cansado / cansado(r) (que cansa)",
+   "ex": "I am tired because the job was tiring.",
+   "note": "Sustantivo: tiredness (sufijo -ness). Error común: 'tireness'. Chat 16/12/2026.",
+   "confusionWith": "-ed (efecto) vs -ing (causa)",
+   "ph": "/ˈtaɪəd/ · /ˈtaɪərɪŋ/"
+  },
+  {
+   "id": "gr21",
+   "term": "FINISH + AT / IN / ON / BY",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "The preposition after 'finish' depends on what follows: at (exact time), in (period), on (day), by (deadline)",
+   "es": "La preposición depende de lo que sigue: at (hora), in (plazo/mes/año), on (día), by (fecha límite)",
+   "ex": "We finish at 6. / in December. / on Friday. / The report must be finished by Monday.",
+   "rule": "✓ finish at 5 pm · ✓ finish in two hours · ✓ finish on Tuesday · ✓ finish by the 20th",
+   "confusionWith": "until (hasta, la acción continúa)",
+   "ph": "/ˈfɪnɪʃ/"
+  },
+  {
+   "id": "gr22",
+   "term": "HAVE TO / HAD TO / MUST / SHOULD / MIGHT",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Modals of obligation, advice and deduction, with past forms",
+   "es": "Modales de obligación, consejo y deducción, con formas de pasado",
+   "ex": "I had to restart the pump. / You should have called me. / He must have left.",
+   "rule": "✓ must/have to = obligación | ✓ had to = pasado de must/have to | ✓ will have to = futuro | ✓ should have + pp = consejo no seguido | ✓ must / might / can't have + pp = deducción sobre el pasado | ✗ NOT 'musted'",
+   "confusionWith": "gr12 mustn't vs don't have to",
+   "ph": "/hæv tuː/ · /hæd tuː/ · /ˈmʌst əv/"
+  },
+  {
+   "id": "gr23",
+   "term": "IT TAKES + persona + tiempo + TO + verbo",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Structure to express how long something lasts for someone",
+   "es": "Estructura para decir cuánto tiempo necesita alguien para hacer algo",
+   "ex": "It takes me ten minutes to calibrate the probe. / It's taking me a while.",
+   "rule": "✓ It takes + me/him + time + to + verb | ✓ It's taking me a while = proceso en curso | ✗ NOT 'I take time to'",
+   "ph": "/ɪt teɪks miː/"
   }
  ],
  "PV9_META": {
@@ -7758,7 +7986,7 @@
    "ph": "/ɡɪv ɒf/",
    "sep": "I",
    "f": 1,
-   "note": "Muy útil en aguas y residuos: give off fumes / a smell."
+   "note": "Muy útil en aguas y residuos: give off fumes / a smell. Give off es inseparable en la mayoría de diccionarios (give off a smell). Chat 16/12/2026."
   },
   {
    "id": "t9_give06",
@@ -8030,6 +8258,11 @@
   }
  ],
  "changelog": [
+  {
+   "version": "2026.12.16",
+   "date": "2026-12-16",
+   "notes": "+20 términos del chat 16/12/2026 (lecturer, grant, soar, historic/historical, pothole, dine, coat/coast/cost, Navidad, odd/weird/quirky, finish+prep, modales, it takes…) y notas ampliadas en umpteen, go on, give off. Total 444 + 204 (9 verbos) + 60 (pronunciación)."
+  },
   {
    "version": "2026.12.13",
    "date": "2026-12-13",
