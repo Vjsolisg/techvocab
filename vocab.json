@@ -1,7 +1,7 @@
 {
- "version": "2026.12.16",
- "updated": "2026-12-16",
- "notes": "+20 términos del chat 16/12/2026 (lecturer, grant, soar, historic/historical, pothole, dine, coat/coast/cost, Navidad, odd/weird/quirky, finish+prep, modales, it takes…) y notas ampliadas en umpteen, go on, give off.",
+ "version": "2026.12.17",
+ "updated": "2026-12-17",
+ "notes": "+1 término del chat 17/12/2026 (look like / take after / resemble / be like).",
  "CATS": {
   "general": {
    "label": "General English",
@@ -5072,6 +5072,18 @@
    "ex": "It takes me ten minutes to calibrate the probe. / It's taking me a while.",
    "rule": "✓ It takes + me/him + time + to + verb | ✓ It's taking me a while = proceso en curso | ✗ NOT 'I take time to'",
    "ph": "/ɪt teɪks miː/"
+  },
+  {
+   "id": "ev118",
+   "term": "You look like / take after / resemble / are like",
+   "type": "Expresiones",
+   "cat": "everyday",
+   "en": "Ways to say someone is similar to someone else: look like (appearance), take after (family inheritance), resemble (formal), be like (character), remind me of",
+   "es": "Te pareces a…: look like (físicamente), take after (a un familiar), resemble (formal), be like (carácter), me recuerdas a…",
+   "ex": "You look like your father. / She takes after her mother. / You remind me of an old friend.",
+   "note": "'Resemble' no lleva preposición (resemble him, no 'resemble to'). 'Take after' es inseparable (ver t9_take02). 'What does he look like?' pregunta por el aspecto. Chat 17/12/2026.",
+   "confusionWith": "like (verbo, gustar) vs look like / be like",
+   "ph": "/lʊk laɪk/ · /teɪk ˈɑːftə/ · /rɪˈzembl/"
   }
  ],
  "PV9_META": {
@@ -8258,6 +8270,11 @@
   }
  ],
  "changelog": [
+  {
+   "version": "2026.12.17",
+   "date": "2026-12-17",
+   "notes": "+1 término del chat 17/12/2026 (look like / take after / resemble / be like). Total 445 + 204 (9 verbos) + 60 (pronunciación)."
+  },
   {
    "version": "2026.12.16",
    "date": "2026-12-16",
