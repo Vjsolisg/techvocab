@@ -1,6 +1,6 @@
 {
- "version": "2026.12.17",
- "updated": "2026-12-17",
+ "version": "2026.12.20",
+ "updated": "2026-12-20",
  "notes": "+1 término del chat 17/12/2026 (look like / take after / resemble / be like).",
  "CATS": {
   "general": {
@@ -5084,6 +5084,201 @@
    "note": "'Resemble' no lleva preposición (resemble him, no 'resemble to'). 'Take after' es inseparable (ver t9_take02). 'What does he look like?' pregunta por el aspecto. Chat 17/12/2026.",
    "confusionWith": "like (verbo, gustar) vs look like / be like",
    "ph": "/lʊk laɪk/ · /teɪk ˈɑːftə/ · /rɪˈzembl/"
+  },
+  {
+   "id": "d21",
+   "term": "Revision (Rev.) / revision history",
+   "type": "Estado Doc.",
+   "cat": "documentation",
+   "en": "a numbered version of a drawing or document; the revision history table records what changed, when and who approved it",
+   "es": "Revisión (Rev.) / control de revisiones — versión numerada de un plano o documento; la tabla de revisiones indica qué cambió, cuándo y quién lo aprobó",
+   "ex": "Please work from Rev. C of the P&ID; Rev. B is superseded.",
+   "note": "Superseded = anulado y sustituido por una revisión posterior. Rev. 0 suele ser la primera emisión aprobada.",
+   "ph": "/rɪˈvɪʒn ˈhɪstri/"
+  },
+  {
+   "id": "d22",
+   "term": "Variation order (US: change order)",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "formal instruction that changes the agreed scope, cost or time of a contract",
+   "es": "Orden de cambio / modificado — instrucción formal que altera el alcance, el coste o el plazo acordados en un contrato",
+   "ex": "The extra sludge pump was added through a variation order approved by the client.",
+   "note": "UK: variation (order); US: change order.",
+   "ph": "/ˌveəriˈeɪʃn ˈɔːdə/"
+  },
+  {
+   "id": "d23",
+   "term": "Commissioning report",
+   "type": "Documento",
+   "cat": "documentation",
+   "en": "document recording the tests and checks carried out to prove that a new plant or piece of equipment works as designed",
+   "es": "Informe de puesta en marcha — documento que recoge las pruebas que demuestran que una instalación o un equipo nuevo funciona según el diseño",
+   "ex": "The commissioning report shows the UV system reached the design dose at peak flow.",
+   "note": "Commission (verbo) = poner en marcha; decommission = desmantelar o poner fuera de servicio.",
+   "ph": "/kəˈmɪʃənɪŋ rɪˌpɔːt/"
+  },
+  {
+   "id": "d24",
+   "term": "HAZOP (Hazard and Operability study)",
+   "type": "Procedimiento",
+   "cat": "documentation",
+   "en": "structured team review of a process design, line by line, using guide words (no, more, less, reverse…) to find hazards and operating problems",
+   "es": "Estudio HAZOP — revisión sistemática en equipo del diseño de un proceso, línea a línea, con palabras guía (no, más, menos, inverso…) para detectar riesgos y problemas de operación",
+   "ex": "The HAZOP flagged reverse flow from the digester into the gas holder.",
+   "ph": "/ˈhæzɒp/"
+  },
+  {
+   "id": "m21",
+   "term": "Kick-off meeting",
+   "type": "Término Reunión",
+   "cat": "meetings",
+   "en": "first meeting of a project, where the team agrees objectives, roles, schedule and communication",
+   "es": "Reunión de lanzamiento (de inicio) — primera reunión del proyecto para acordar objetivos, funciones, plazos y comunicación",
+   "ex": "The kick-off meeting with the contractor is on Monday at the treatment plant.",
+   "note": "Verbo: kick off (the meeting) = empezar. Sustantivo con guion: a kick-off.",
+   "ph": "/ˈkɪk ɒf ˌmiːtɪŋ/"
+  },
+  {
+   "id": "m22",
+   "term": "Matters arising",
+   "type": "Término Reunión",
+   "cat": "meetings",
+   "en": "agenda item to review points from the previous minutes that need an update",
+   "es": "Asuntos derivados del acta anterior — punto del orden del día para repasar lo pendiente de la reunión previa",
+   "ex": "Under matters arising, the lab confirmed the new phosphorus analyser has been installed.",
+   "note": "Suele ir tras la aprobación del acta (approval of the minutes) y antes de los puntos nuevos.",
+   "ph": "/ˌmætəz əˈraɪzɪŋ/"
+  },
+  {
+   "id": "m23",
+   "term": "Go round the table",
+   "type": "Expresión",
+   "cat": "meetings",
+   "en": "to ask each participant in turn for their opinion or update",
+   "es": "Hacer una ronda — pedir la opinión o el estado de cada participante por turno",
+   "ex": "Let's go round the table quickly: plant status first, then maintenance.",
+   "ph": "/ɡəʊ raʊnd ðə ˈteɪbl/"
+  },
+  {
+   "id": "m24",
+   "term": "Carry over (an item)",
+   "type": "Phrasal Verb",
+   "cat": "meetings",
+   "en": "to move an agenda item that was not dealt with to the next meeting",
+   "es": "Aplazar un punto a la próxima reunión, pasarlo a la siguiente",
+   "ex": "We ran out of time, so the energy audit will be carried over to next week.",
+   "note": "Separable: carry the item over / carry over the item.",
+   "ph": "/ˌkæri ˈəʊvə/"
+  },
+  {
+   "id": "c21",
+   "term": "RFI (Request for Information)",
+   "type": "Acrónimo",
+   "cat": "communication",
+   "en": "formal written question from a contractor or bidder asking the client to clarify a design, specification or tender document",
+   "es": "Solicitud de información / aclaración — consulta formal por escrito de un contratista o licitador para aclarar un diseño, pliego o documento",
+   "ex": "We raised an RFI about the blower duty point because the datasheet and the spec don't match.",
+   "note": "Raise / submit an RFI; answer / close out an RFI.",
+   "ph": "/ˌɑːr ef ˈaɪ/"
+  },
+  {
+   "id": "c22",
+   "term": "Escalate (an issue)",
+   "type": "Verbo",
+   "cat": "communication",
+   "en": "to pass a problem to a higher level of management because it cannot be solved at the current level",
+   "es": "Escalar un asunto — elevarlo a un nivel superior de dirección porque no se resuelve en el nivel actual",
+   "ex": "If the supplier misses the new delivery date, I'll escalate it to procurement.",
+   "ph": "/ˈeskəleɪt/"
+  },
+  {
+   "id": "c23",
+   "term": "Sign-off",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "formal approval that a document, design or piece of work is accepted",
+   "es": "Aprobación formal, visto bueno final",
+   "ex": "We need the client's sign-off on the layout before ordering the tanks.",
+   "note": "Verbo: sign off (on) something = aprobarlo formalmente. Sustantivo con guion: sign-off.",
+   "ph": "/ˈsaɪn ɒf/"
+  },
+  {
+   "id": "s25",
+   "term": "Coolant (antifreeze) draining",
+   "type": "Operación",
+   "cat": "scrapping",
+   "en": "removal of the engine coolant, a glycol-based fluid, from the radiator and cooling circuit during ELV depollution",
+   "es": "Extracción del líquido refrigerante (anticongelante) — vaciado del fluido a base de glicol del radiador y el circuito de refrigeración durante la descontaminación del VFU",
+   "ex": "Coolant draining is done with the vehicle on the depollution rig, and the fluid is stored in a labelled drum.",
+   "note": "Glycol /ˈɡlaɪkɒl/: etilenglicol o propilenglicol, tóxico.",
+   "ph": "/ˈkuːlənt ˌdreɪnɪŋ/"
+  },
+  {
+   "id": "s26",
+   "term": "Wiring harness",
+   "type": "Componente",
+   "cat": "scrapping",
+   "en": "bundle of electrical cables and connectors that runs through the vehicle; removed to recover copper and reduce copper in shredded steel",
+   "es": "Mazo de cables (cableado) — conjunto de cables y conectores del vehículo; se extrae para recuperar cobre y reducir el cobre en la chatarra fragmentada",
+   "ex": "Pulling the wiring harness before shredding keeps copper out of the steel scrap.",
+   "note": "El cobre contamina el acero reciclado (tramp element): se busca retirarlo antes de la fragmentadora.",
+   "ph": "/ˈwaɪərɪŋ ˌhɑːnɪs/"
+  },
+  {
+   "id": "s27",
+   "term": "Windscreen removal (US: windshield)",
+   "type": "Operación",
+   "cat": "scrapping",
+   "en": "taking out the laminated front glass, usually by cutting the bonding adhesive, so the glass can be recycled separately",
+   "es": "Desmontaje del parabrisas — extracción del vidrio laminado delantero, normalmente cortando el adhesivo, para reciclar el vidrio por separado",
+   "ex": "Windscreen removal is faster with an oscillating cutter than with a wire.",
+   "note": "Laminated glass (parabrisas, con lámina de PVB) vs toughened/tempered glass (lunas laterales, se rompe en fragmentos).",
+   "ph": "/ˈwɪndskriːn rɪˌmuːvl/"
+  },
+  {
+   "id": "w34",
+   "term": "Struvite",
+   "type": "Material",
+   "cat": "water",
+   "en": "magnesium ammonium phosphate crystal that scales pipes in digested-sludge lines; it can also be precipitated on purpose to recover phosphorus as a fertiliser",
+   "es": "Estruvita — fosfato amónico magnésico que incrusta tuberías en las líneas de lodo digerido; también se precipita a propósito para recuperar fósforo como fertilizante",
+   "ex": "Struvite scaling blocked the centrate line, so we are studying a phosphorus recovery reactor.",
+   "note": "MgNH₄PO₄·6H₂O. Centrate = escurrido de centrífuga.",
+   "ph": "/ˈstruːvaɪt/"
+  },
+  {
+   "id": "w35",
+   "term": "SVI (Sludge Volume Index)",
+   "type": "Parámetro",
+   "cat": "water",
+   "en": "volume in mL occupied by 1 g of activated sludge after 30 minutes of settling; indicates how well the sludge settles",
+   "es": "IVF (índice volumétrico de fangos) — volumen en mL que ocupa 1 g de fango activado tras 30 minutos de decantación; indica la sedimentabilidad",
+   "ex": "The SVI rose to 220 mL/g, which suggests filamentous bulking.",
+   "note": "SVI = SV30 (mL/L) × 1000 / MLSS (mg/L). Bulking = esponjamiento (bulking) del fango.",
+   "ph": "/ˌes viː ˈaɪ/"
+  },
+  {
+   "id": "gr24",
+   "term": "BOTH / EITHER / NEITHER",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Words to talk about two things: both = the two; either = one or the other; neither = not one and not the other",
+   "es": "Para hablar de dos cosas: both = los dos; either = uno u otro (o cualquiera de los dos); neither = ninguno de los dos",
+   "ex": "Both pumps are running. / Either filter can be backwashed first. / Neither sample met the limit.",
+   "rule": "✓ both A and B (+ plural) | ✓ either A or B | ✓ neither A nor B | ✓ neither + singular: Neither pump works | ✗ NOT 'Neither pump doesn't work' (no doble negación)",
+   "ph": "/bəʊθ/ · /ˈaɪðə/ · /ˈnaɪðə/"
+  },
+  {
+   "id": "gr25",
+   "term": "Reported speech (backshift)",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "When we report what someone said with a past reporting verb, the tense usually moves one step back",
+   "es": "Estilo indirecto: con un verbo introductorio en pasado, el tiempo verbal suele retroceder un paso",
+   "ex": "'The pump is leaking.' → He said (that) the pump was leaking. / 'We will send the report.' → They said they would send the report.",
+   "rule": "✓ is → was | ✓ will → would | ✓ can → could | ✓ have done → had done | ✓ Sin cambio si sigue siendo cierto: She said the plant treats 20,000 m³/day",
+   "ph": "/rɪˈpɔːtɪd spiːtʃ/"
   }
  ],
  "PV9_META": {
@@ -8270,6 +8465,11 @@
   }
  ],
  "changelog": [
+  {
+   "version": "2026.12.20",
+   "date": "2026-12-20",
+   "notes": "Ampliación semanal: +18 términos (documentación 4, reuniones 4, comunicación 3, VFU 3, aguas 2, gramática 2). Total 463 + 204 (9 verbos) + 60 (pronunciación)."
+  },
   {
    "version": "2026.12.17",
    "date": "2026-12-17",
