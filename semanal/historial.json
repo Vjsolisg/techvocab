@@ -47,7 +47,27 @@
     "put forward",
     "give off"
    ],
-   "threadId": "1a2734bbfe4ddb21"
+   "threadId": "1a2734bbfe4ddb21",
+   "respuesta": null
+  },
+  {
+   "semana": "2026-12-21",
+   "enviado": "2026-12-21",
+   "ids": [
+    "t9_put01",
+    "t9_take04",
+    "t9_go14",
+    "t9_come08",
+    "t9_look16"
+   ],
+   "terms": [
+    "put off",
+    "take on",
+    "go down",
+    "come up with",
+    "look out for"
+   ],
+   "threadId": "1a29758de2efe2f0"
   }
  ]
 }
