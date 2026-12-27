@@ -1,6 +1,6 @@
 {
- "version": "2026.12.20",
- "updated": "2026-12-20",
+ "version": "2026.12.27",
+ "updated": "2026-12-27",
  "notes": "+1 término del chat 17/12/2026 (look like / take after / resemble / be like).",
  "CATS": {
   "general": {
@@ -5279,6 +5279,201 @@
    "ex": "'The pump is leaking.' → He said (that) the pump was leaking. / 'We will send the report.' → They said they would send the report.",
    "rule": "✓ is → was | ✓ will → would | ✓ can → could | ✓ have done → had done | ✓ Sin cambio si sigue siendo cierto: She said the plant treats 20,000 m³/day",
    "ph": "/rɪˈpɔːtɪd spiːtʃ/"
+  },
+  {
+   "id": "c24",
+   "term": "I'm afraid (that)…",
+   "type": "Fórmula",
+   "cat": "communication",
+   "en": "polite phrase used to introduce bad news, a refusal or a disagreement",
+   "es": "Me temo que… / Lamento decir que… — fórmula cortés para dar una mala noticia, rechazar algo o discrepar",
+   "ex": "I'm afraid the membranes won't arrive before the end of January.",
+   "note": "No expresa miedo: es suavizador. Respuesta corta: I'm afraid so / I'm afraid not.",
+   "ph": "/aɪm əˈfreɪd/"
+  },
+  {
+   "id": "c25",
+   "term": "Would you mind + -ing…?",
+   "type": "Estructura",
+   "cat": "communication",
+   "en": "very polite way to ask someone to do something",
+   "es": "¿Le importaría…? — forma muy cortés de pedir algo",
+   "ex": "Would you mind sending me the lab results by Friday?",
+   "note": "Va con -ing, no con infinitivo. Para aceptar se responde en negativo: Not at all / No, of course not.",
+   "ph": "/wʊd juː ˈmaɪnd/"
+  },
+  {
+   "id": "c26",
+   "term": "Bear with me",
+   "type": "Expresión",
+   "cat": "communication",
+   "en": "please be patient for a moment while I do or find something",
+   "es": "Un momento, por favor; tenga paciencia — mientras busco o hago algo",
+   "ex": "Bear with me while I find the latest flow data in SCADA.",
+   "note": "Bear (soportar), no bare (desnudo). Muy usado en llamadas y reuniones online.",
+   "ph": "/beə wɪð miː/"
+  },
+  {
+   "id": "c27",
+   "term": "Deadline",
+   "type": "Sustantivo",
+   "cat": "communication",
+   "en": "the latest time or date by which something must be finished or delivered",
+   "es": "Fecha límite, plazo final",
+   "ex": "The deadline for submitting the tender is 15 January at 12:00.",
+   "note": "Meet a deadline (cumplirlo) / miss a deadline (incumplirlo) / extend a deadline (ampliarlo).",
+   "ph": "/ˈdedlaɪn/"
+  },
+  {
+   "id": "d25",
+   "term": "Draft",
+   "type": "Sustantivo / Verbo",
+   "cat": "documentation",
+   "en": "an early version of a document that will be reviewed and changed; to write that version",
+   "es": "Borrador; redactar (un primer texto)",
+   "ex": "I've drafted the O&M procedure: could you review the first draft by Thursday?",
+   "note": "First draft, final draft, draft for comments. UK 'draught' es corriente de aire o cerveza de barril.",
+   "ph": "/drɑːft/"
+  },
+  {
+   "id": "d26",
+   "term": "Glossary",
+   "type": "Sección",
+   "cat": "documentation",
+   "en": "alphabetical list of technical terms and abbreviations used in a document, with their meanings",
+   "es": "Glosario — lista alfabética de términos técnicos y abreviaturas de un documento con su significado",
+   "ex": "Add BOD, COD and SRT to the glossary at the end of the report.",
+   "ph": "/ˈɡlɒsəri/"
+  },
+  {
+   "id": "d27",
+   "term": "Proofread",
+   "type": "Verbo irregular",
+   "cat": "documentation",
+   "en": "to read a text carefully to find and correct spelling, grammar and formatting mistakes",
+   "es": "Revisar un texto (corregir erratas, gramática y formato)",
+   "ex": "Please proofread the executive summary before we send it to the client.",
+   "note": "Irregular: proofread – proofread – proofread (pasado pronunciado /ˈpruːfred/).",
+   "ph": "/ˈpruːfriːd/"
+  },
+  {
+   "id": "m25",
+   "term": "Circulate (the minutes)",
+   "type": "Verbo",
+   "cat": "meetings",
+   "en": "to send a document to all the people who need to see it",
+   "es": "Distribuir, hacer circular (el acta, un documento) entre los asistentes",
+   "ex": "I'll circulate the minutes by Wednesday; please send me any corrections.",
+   "ph": "/ˈsɜːkjəleɪt/"
+  },
+  {
+   "id": "m26",
+   "term": "Unanimous",
+   "type": "Adjetivo",
+   "cat": "meetings",
+   "en": "agreed by everyone present, with nobody against",
+   "es": "Unánime — aprobado por todos los presentes, sin votos en contra",
+   "ex": "The decision to replace the blowers was unanimous.",
+   "note": "Adverbio: unanimously (approved unanimously). Pronunciación: /juː/ al inicio.",
+   "ph": "/juːˈnænɪməs/"
+  },
+  {
+   "id": "m27",
+   "term": "Raise a point",
+   "type": "Colocación",
+   "cat": "meetings",
+   "en": "to mention an issue or question so that the group can discuss it",
+   "es": "Plantear una cuestión o un tema en una reunión",
+   "ex": "Can I raise a point about the night shift before we move on?",
+   "note": "Raise (transitivo: raise a point / an issue / a concern) vs rise (intransitivo: costs rise).",
+   "ph": "/reɪz ə pɔɪnt/"
+  },
+  {
+   "id": "gr26",
+   "term": "I WISH / IF ONLY",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "To express regret or a wish for something different: past simple for present situations, past perfect for past situations, would for annoying behaviour",
+   "es": "Para expresar deseo o arrepentimiento: pasado simple (presente), pasado perfecto (pasado), would (algo que molesta)",
+   "ex": "I wish we had a spare pump. / I wish we had checked the valve. / I wish the contractor would answer my emails.",
+   "rule": "✓ wish + past simple = presente (I wish I knew) | ✓ wish + past perfect = pasado (I wish I had known) | ✓ wish + would = queja | ✓ I wish I were (formal) / was | ✗ NOT 'I wish I would' (sobre uno mismo)",
+   "ph": "/aɪ wɪʃ/ · /ɪf ˈəʊnli/"
+  },
+  {
+   "id": "gr27",
+   "term": "ACTUALLY (falso amigo)",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "'Actually' means 'in fact / really', often to correct or add something unexpected; it does not mean 'currently'",
+   "es": "'Actually' = en realidad, de hecho; NO significa 'actualmente' (currently / at present / nowadays)",
+   "ex": "The pump isn't broken; actually, the sensor was faulty. / The plant currently treats 20,000 m³/day.",
+   "rule": "✓ actually = en realidad | ✓ actualmente = currently, at present | ✗ NOT 'Actually the plant treats…' para decir 'actualmente'",
+   "ph": "/ˈæktʃuəli/"
+  },
+  {
+   "id": "gr28",
+   "term": "SHOULD HAVE / COULD HAVE / MUST HAVE + participio",
+   "type": "Grammar Rule",
+   "cat": "grammar",
+   "en": "Modal perfects talk about the past: should have = criticism or regret; could have = possibility that did not happen; must have = logical deduction",
+   "es": "Modales en pasado: should have = debería haber (crítica, arrepentimiento); could have = podría haber (no ocurrió); must have = debe de haber (deducción)",
+   "ex": "We should have ordered spares earlier. / It could have been much worse. / The filter must have clogged overnight.",
+   "rule": "✓ modal + have + participio | ✓ should've /ˈʃʊdəv/ en habla | ✗ NOT 'should of' (error de escritura)",
+   "ph": "/ˈʃʊd əv/ · /ˈkʊd əv/ · /ˈmʌst əv/"
+  },
+  {
+   "id": "s28",
+   "term": "PGMs (Platinum Group Metals)",
+   "type": "Material",
+   "cat": "scrapping",
+   "en": "platinum, palladium and rhodium contained in the catalytic converter coating; the main value of a used converter",
+   "es": "Metales del grupo del platino (MGP) — platino, paladio y rodio del recubrimiento del catalizador; el principal valor de un catalizador usado",
+   "ex": "Catalytic converters are graded by their PGM content before they are sold to the refiner.",
+   "note": "Palladium /pəˈleɪdiəm/, rhodium /ˈrəʊdiəm/.",
+   "ph": "/ˌpiː dʒiː ˈemz/"
+  },
+  {
+   "id": "s29",
+   "term": "Bumper (plastic recovery)",
+   "type": "Componente",
+   "cat": "scrapping",
+   "en": "front or rear plastic part of the car body, usually polypropylene, that can be removed and recycled as a single plastic",
+   "es": "Paragolpes (recuperación de plástico) — pieza plástica delantera o trasera, normalmente de polipropileno (PP), que se desmonta y recicla como plástico monomaterial",
+   "ex": "We remove the bumpers and sell the clean PP to a plastics recycler.",
+   "note": "US: bumper o fender (fender en UK = guardabarros/aleta en algunos usos). Marcado de material: >PP-EPDM<.",
+   "ph": "/ˈbʌmpə/"
+  },
+  {
+   "id": "s30",
+   "term": "Traceability",
+   "type": "Sustantivo",
+   "cat": "scrapping",
+   "en": "ability to follow a vehicle, part or waste through each step, from reception to final treatment, with records",
+   "es": "Trazabilidad — poder seguir un vehículo, una pieza o un residuo en cada etapa, desde la recepción hasta el tratamiento final, con registros",
+   "ex": "Each reused part is labelled with the vehicle's ID to guarantee full traceability.",
+   "ph": "/ˌtreɪsəˈbɪləti/"
+  },
+  {
+   "id": "w36",
+   "term": "UV disinfection",
+   "type": "Proceso",
+   "cat": "water",
+   "en": "disinfection with ultraviolet light, which damages the DNA of microorganisms without adding chemicals",
+   "es": "Desinfección ultravioleta (UV) — inactiva los microorganismos dañando su ADN sin añadir reactivos",
+   "ex": "UV disinfection needs low turbidity, so the lamps are installed after the sand filters.",
+   "note": "Dose in mJ/cm². UV transmittance (UVT) = transmitancia UV del agua; no deja residual, a diferencia del cloro.",
+   "ph": "/ˌjuː ˈviː dɪsˌɪnˈfekʃn/"
+  },
+  {
+   "id": "w37",
+   "term": "Odour control",
+   "type": "Proceso",
+   "cat": "water",
+   "en": "capture and treatment of foul air (mainly hydrogen sulphide and ammonia) from works such as inlet works and sludge handling, e.g. with chemical scrubbers or biofilters",
+   "es": "Desodorización — captación y tratamiento del aire viciado (sobre todo H₂S y amoniaco) del pretratamiento y la línea de fangos, con torres de lavado químico o biofiltros",
+   "ex": "After the complaints, we covered the inlet works and added a biofilter for odour control.",
+   "note": "US: odor. Scrubber = torre de lavado; biofilter = biofiltro.",
+   "ph": "/ˈəʊdə kənˌtrəʊl/"
   }
  ],
  "PV9_META": {
@@ -8465,6 +8660,11 @@
   }
  ],
  "changelog": [
+  {
+   "version": "2026.12.27",
+   "date": "2026-12-27",
+   "notes": "Ampliación semanal: +18 términos (comunicación 4, documentación 3, reuniones 3, gramática 3, VFU 3, aguas 2). Total 481 + 204 (9 verbos) + 60 (pronunciación)."
+  },
   {
    "version": "2026.12.20",
    "date": "2026-12-20",
