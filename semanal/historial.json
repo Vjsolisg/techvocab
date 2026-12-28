@@ -67,7 +67,27 @@
     "come up with",
     "look out for"
    ],
-   "threadId": "1a29758de2efe2f0"
+   "threadId": "1a29758de2efe2f0",
+   "respuesta": null
+  },
+  {
+   "semana": "2026-12-28",
+   "enviado": "2026-12-28",
+   "ids": [
+    "t9_get20",
+    "t9_look07",
+    "t9_give06",
+    "t9_put15",
+    "t9_turn13"
+   ],
+   "terms": [
+    "get down to",
+    "look up",
+    "give out",
+    "put together",
+    "turn to"
+   ],
+   "threadId": "1a2bb6569b6a5d5b"
   }
  ]
 }
